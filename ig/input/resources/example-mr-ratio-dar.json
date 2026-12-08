@@ -3,12 +3,12 @@
   "id": "tb-new-cases-female-kathmandu-2078-baishak",
   "meta": {
     "profile": [
-      "https://iihms.gov.np/fhir/StructureDefinition/tb-measure-report"
+      "https://ihims.gov.np/fhir/StructureDefinition/tb-measure-report"
     ]
   },
   "status": "complete",
   "type": "summary",
-  "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-female",
+  "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-female",
   "subject": {
     "reference": "Location/loc-kathmandu",
     "display": "Kathmandu District, Nepal"
@@ -35,7 +35,7 @@
             "valueString": "2077/78"
           }
         ],
-        "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period"
+        "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period"
       }
     ],
     "start": "2021-04-16",
@@ -59,7 +59,7 @@
             "extension": [
               {
                 "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                "valueCode": "not-reported"
+                "valueCode": "unknown"
               }
             ]
           }
@@ -82,7 +82,7 @@
           "extension": [
             {
               "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-              "valueCode": "not-reported"
+              "valueCode": "unknown"
             }
           ]
         },

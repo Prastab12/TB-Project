@@ -1,7 +1,7 @@
 ================================================================================
 PHASE 4: FHIR R4 MEASUREREPORT GENERATION REPORT
 ================================================================================
-Project    : IIHMS TB Data Standardization | Kathmandu District, Nepal
+Project    : IHIMS TB Data Standardization | Kathmandu District, Nepal
 Generated  : 2026-06-04
 FHIR Ver   : R4 (4.0.1)
 Status     : COMPLETE

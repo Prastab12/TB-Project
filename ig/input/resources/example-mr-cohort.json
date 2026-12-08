@@ -3,12 +3,12 @@
   "id": "tb-cured-kathmandu-2078-shrawan",
   "meta": {
     "profile": [
-      "https://iihms.gov.np/fhir/StructureDefinition/tb-measure-report"
+      "https://ihims.gov.np/fhir/StructureDefinition/tb-measure-report"
     ]
   },
   "status": "complete",
   "type": "summary",
-  "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-cured",
+  "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-cured",
   "subject": {
     "reference": "Location/loc-kathmandu",
     "display": "Kathmandu District, Nepal"
@@ -35,7 +35,7 @@
             "valueString": "2078/79"
           }
         ],
-        "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period"
+        "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period"
       }
     ],
     "start": "2021-07-16",

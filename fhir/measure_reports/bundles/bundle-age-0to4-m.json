@@ -10,7 +10,7 @@
   "timestamp": "2026-06-04T08:17:55Z",
   "entry": [
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Organization/org-mohp",
+      "fullUrl": "https://ihims.gov.np/fhir/Organization/org-mohp",
       "resource": {
         "resourceType": "Organization",
         "id": "org-mohp",
@@ -21,7 +21,7 @@
         },
         "identifier": [
           {
-            "system": "https://iihms.gov.np/fhir/NamingSystem/organization-id",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/organization-id",
             "value": "org-mohp"
           }
         ],
@@ -32,7 +32,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Organization/org-ntp",
+      "fullUrl": "https://ihims.gov.np/fhir/Organization/org-ntp",
       "resource": {
         "resourceType": "Organization",
         "id": "org-ntp",
@@ -43,7 +43,7 @@
         },
         "identifier": [
           {
-            "system": "https://iihms.gov.np/fhir/NamingSystem/organization-id",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/organization-id",
             "value": "org-ntp"
           }
         ],
@@ -52,13 +52,13 @@
           "NTP"
         ],
         "partOf": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-mohp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-mohp",
           "display": "Ministry of Health and Population, Nepal"
         }
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+      "fullUrl": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
       "resource": {
         "resourceType": "Location",
         "id": "loc-kathmandu",
@@ -69,7 +69,7 @@
         },
         "identifier": [
           {
-            "system": "https://iihms.gov.np/fhir/NamingSystem/location-id",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/location-id",
             "value": "loc-kathmandu"
           }
         ],
@@ -86,7 +86,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-baishak",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-baishak",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-baishak",
@@ -97,20 +97,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -148,7 +148,7 @@
                   "extension": [
                     {
                       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                      "valueCode": "not-reported"
+                      "valueCode": "unknown"
                     }
                   ]
                 }
@@ -174,7 +174,7 @@
                 "extension": [
                   {
                     "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                    "valueCode": "not-reported"
+                    "valueCode": "unknown"
                   }
                 ]
               }
@@ -184,7 +184,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-jestha",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-jestha",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-jestha",
@@ -195,20 +195,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -246,7 +246,7 @@
                   "extension": [
                     {
                       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                      "valueCode": "not-reported"
+                      "valueCode": "unknown"
                     }
                   ]
                 }
@@ -272,7 +272,7 @@
                 "extension": [
                   {
                     "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                    "valueCode": "not-reported"
+                    "valueCode": "unknown"
                   }
                 ]
               }
@@ -282,7 +282,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-asar",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-asar",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-asar",
@@ -293,20 +293,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -344,7 +344,7 @@
                   "extension": [
                     {
                       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                      "valueCode": "not-reported"
+                      "valueCode": "unknown"
                     }
                   ]
                 }
@@ -370,7 +370,7 @@
                 "extension": [
                   {
                     "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                    "valueCode": "not-reported"
+                    "valueCode": "unknown"
                   }
                 ]
               }
@@ -380,7 +380,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-shrawan",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-shrawan",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-shrawan",
@@ -391,20 +391,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -464,7 +464,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-bhadra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-bhadra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-bhadra",
@@ -475,20 +475,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -548,7 +548,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-ashwin",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-ashwin",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-ashwin",
@@ -559,20 +559,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -632,7 +632,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-kartik",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-kartik",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-kartik",
@@ -643,20 +643,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -716,7 +716,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-mangsir",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-mangsir",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-mangsir",
@@ -727,20 +727,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -800,7 +800,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-poush",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-poush",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-poush",
@@ -811,20 +811,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -884,7 +884,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-magh",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-magh",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-magh",
@@ -895,20 +895,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -968,7 +968,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-falgun",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-falgun",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-falgun",
@@ -979,20 +979,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1052,7 +1052,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-chaitra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2078-chaitra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2078-chaitra",
@@ -1063,20 +1063,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1136,7 +1136,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-baishak",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-baishak",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-baishak",
@@ -1147,20 +1147,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1220,7 +1220,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-jestha",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-jestha",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-jestha",
@@ -1231,20 +1231,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1304,7 +1304,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-asar",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-asar",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-asar",
@@ -1315,20 +1315,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1388,7 +1388,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-shrawan",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-shrawan",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-shrawan",
@@ -1399,20 +1399,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1472,7 +1472,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-bhadra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-bhadra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-bhadra",
@@ -1483,20 +1483,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1556,7 +1556,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-ashwin",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-ashwin",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-ashwin",
@@ -1567,20 +1567,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1640,7 +1640,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-kartik",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-kartik",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-kartik",
@@ -1651,20 +1651,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1724,7 +1724,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-mangsir",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-mangsir",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-mangsir",
@@ -1735,20 +1735,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1808,7 +1808,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-poush",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-poush",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-poush",
@@ -1819,20 +1819,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1892,7 +1892,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-magh",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-magh",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-magh",
@@ -1903,20 +1903,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -1976,7 +1976,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-falgun",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-falgun",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-falgun",
@@ -1987,20 +1987,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2060,7 +2060,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-chaitra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2079-chaitra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2079-chaitra",
@@ -2071,20 +2071,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2144,7 +2144,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-baishak",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-baishak",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-baishak",
@@ -2155,20 +2155,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2228,7 +2228,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-jestha",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-jestha",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-jestha",
@@ -2239,20 +2239,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2312,7 +2312,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-asar",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-asar",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-asar",
@@ -2323,20 +2323,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2396,7 +2396,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-shrawan",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-shrawan",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-shrawan",
@@ -2407,20 +2407,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2480,7 +2480,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-bhadra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-bhadra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-bhadra",
@@ -2491,20 +2491,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2564,7 +2564,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-ashwin",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-ashwin",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-ashwin",
@@ -2575,20 +2575,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2648,7 +2648,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-kartik",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-kartik",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-kartik",
@@ -2659,20 +2659,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2732,7 +2732,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-mangsir",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-mangsir",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-mangsir",
@@ -2743,20 +2743,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2816,7 +2816,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-poush",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-poush",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-poush",
@@ -2827,20 +2827,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2900,7 +2900,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-magh",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-magh",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-magh",
@@ -2911,20 +2911,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -2984,7 +2984,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-falgun",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-falgun",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-falgun",
@@ -2995,20 +2995,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3068,7 +3068,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-chaitra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2080-chaitra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2080-chaitra",
@@ -3079,20 +3079,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3152,7 +3152,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-baishak",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-baishak",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-baishak",
@@ -3163,20 +3163,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3236,7 +3236,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-jestha",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-jestha",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-jestha",
@@ -3247,20 +3247,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3320,7 +3320,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-asar",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-asar",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-asar",
@@ -3331,20 +3331,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3404,7 +3404,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-shrawan",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-shrawan",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-shrawan",
@@ -3415,20 +3415,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3488,7 +3488,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-bhadra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-bhadra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-bhadra",
@@ -3499,20 +3499,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3572,7 +3572,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-ashwin",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-ashwin",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-ashwin",
@@ -3583,20 +3583,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3656,7 +3656,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-kartik",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-kartik",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-kartik",
@@ -3667,20 +3667,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3740,7 +3740,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-mangsir",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-mangsir",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-mangsir",
@@ -3751,20 +3751,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3824,7 +3824,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-poush",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-poush",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-poush",
@@ -3835,20 +3835,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3908,7 +3908,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-magh",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-magh",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-magh",
@@ -3919,20 +3919,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -3992,7 +3992,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-falgun",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-falgun",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-falgun",
@@ -4003,20 +4003,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4076,7 +4076,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-chaitra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2081-chaitra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2081-chaitra",
@@ -4087,20 +4087,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4160,7 +4160,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-baishak",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-baishak",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-baishak",
@@ -4171,20 +4171,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4244,7 +4244,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-jestha",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-jestha",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-jestha",
@@ -4255,20 +4255,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4328,7 +4328,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-asar",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-asar",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-asar",
@@ -4339,20 +4339,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4412,7 +4412,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-shrawan",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-shrawan",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-shrawan",
@@ -4423,20 +4423,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4496,7 +4496,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-bhadra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-bhadra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-bhadra",
@@ -4507,20 +4507,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4580,7 +4580,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-ashwin",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-ashwin",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-ashwin",
@@ -4591,20 +4591,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4664,7 +4664,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-kartik",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-kartik",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-kartik",
@@ -4675,20 +4675,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4748,7 +4748,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-mangsir",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-mangsir",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-mangsir",
@@ -4759,20 +4759,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4832,7 +4832,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-poush",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-poush",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-poush",
@@ -4843,20 +4843,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -4916,7 +4916,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-magh",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-magh",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-magh",
@@ -4927,20 +4927,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -5000,7 +5000,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-falgun",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-falgun",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-falgun",
@@ -5011,20 +5011,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",
@@ -5084,7 +5084,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-chaitra",
+      "fullUrl": "https://ihims.gov.np/fhir/MeasureReport/tb-age-0to4-m-kathmandu-2082-chaitra",
       "resource": {
         "resourceType": "MeasureReport",
         "id": "tb-age-0to4-m-kathmandu-2082-chaitra",
@@ -5095,20 +5095,20 @@
         },
         "status": "complete",
         "type": "summary",
-        "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
+        "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-0to4-m",
         "subject": {
-          "reference": "https://iihms.gov.np/fhir/Location/loc-kathmandu",
+          "reference": "https://ihims.gov.np/fhir/Location/loc-kathmandu",
           "display": "Kathmandu District, Nepal"
         },
         "date": "2026-06-04T08:17:55Z",
         "reporter": {
-          "reference": "https://iihms.gov.np/fhir/Organization/org-ntp",
+          "reference": "https://ihims.gov.np/fhir/Organization/org-ntp",
           "display": "National Tuberculosis Programme"
         },
         "period": {
           "extension": [
             {
-              "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+              "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
               "extension": [
                 {
                   "url": "bs-year",

@@ -62,7 +62,7 @@ def validate_measure_report(file_path):
     extensions = period.get("extension", [])
     fiscal_ext = None
     for ext in extensions:
-        if ext.get("url") == "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period":
+        if ext.get("url") == "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period":
             fiscal_ext = ext
             break
             
@@ -106,8 +106,8 @@ def validate_measure_report(file_path):
                         
             if absent_ext:
                 has_absent_reason = True
-                if absent_ext.get("valueCode") != "not-reported":
-                    errors.append(f"Tier 3 Error: DataAbsentReason valueCode must be 'not-reported', got '{absent_ext.get('valueCode')}'")
+                if absent_ext.get("valueCode") != "unknown":
+                    errors.append(f"Tier 3 Error: DataAbsentReason valueCode must be 'unknown', got '{absent_ext.get('valueCode')}'")
                 if "count" in pop:
                     errors.append(f"Tier 3 Error: Property 'count' must be omitted when data absent reason extension is present under group[{g_idx}] population[{p_idx}].")
             else:
@@ -124,11 +124,11 @@ def validate_measure_report(file_path):
                 val_exts = score_obj["_value"].get("extension", [])
                 score_absent = False
                 for ext in val_exts:
-                    if ext.get("url") == "http://hl7.org/fhir/StructureDefinition/data-absent-reason" and ext.get("valueCode") == "not-reported":
+                    if ext.get("url") == "http://hl7.org/fhir/StructureDefinition/data-absent-reason" and ext.get("valueCode") == "unknown":
                         score_absent = True
                         break
                 if not score_absent:
-                    errors.append(f"Tier 3 Error: Missing 'not-reported' data-absent-reason extension in measureScoreQuantity._value.")
+                    errors.append(f"Tier 3 Error: Missing 'unknown' data-absent-reason extension in measureScoreQuantity._value.")
         else:
             if "value" not in score_obj:
                 errors.append(f"Tier 3 Error: Missing measureScoreQuantity.value property for valid count calculations.")

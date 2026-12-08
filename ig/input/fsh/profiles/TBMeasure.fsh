@@ -6,7 +6,7 @@
 //   - 26 ratio  (monthly notification: new cases, relapse, total notified, HIV, 16 age-sex bands)
 //   - 6 cohort  (annual treatment outcomes: pbc_reg, cured, failed, died, ltfu, not_eval)
 //
-// Canonical base: https://iihms.gov.np/fhir
+// Canonical base: https://ihims.gov.np/fhir
 // ─────────────────────────────────────────────────────────────────────────────
 
 Profile:     TBMeasure

@@ -1,7 +1,7 @@
 ================================================================================
    KATHMANDU DISTRICT — TB DATA INTEGRATION REPORT
    Phase 1 to Phase 4 | District-Specific Analysis
-   Integrated Health Information Management System (IIHMS), Nepal
+   Integrated Health Information Management Section (IHIMS), Nepal
 ================================================================================
 
 Prepared by     : Prastab Paudel
@@ -57,7 +57,7 @@ TABLE OF CONTENTS
   District Name       : Kathmandu
   Province            : Bagmati Province, Nepal
   FHIR Location ID    : loc-kathmandu
-  FHIR Canonical      : https://iihms.gov.np/fhir/Location/loc-kathmandu
+  FHIR Canonical      : https://ihims.gov.np/fhir/Location/loc-kathmandu
   Reporting Body      : National Tuberculosis Programme (NTP)
   CBS Population Range: 2,049,618 (BS 2078 Shrawan) to 2,188,035 (BS 2082 Asar)
                         Monthly-interpolated Central Bureau of Statistics
@@ -92,7 +92,7 @@ comprised 780 rows for 13 districts. Kathmandu's contribution was 60 rows
 -------------------------------------------------
 All missingness in Kathmandu's 60-row dataset originates from a single
 structural event: three under-reported months in BS 2078 (Baishak, Jestha,
-Asar) where DHIS2/IIHMS data was not collected.
+Asar) where DHIS2/IHIMS data was not collected.
 
   Perfectly complete rows            : 57 of 60 (95.0%)
   Rows with missing values           : 3 of 60 (5.0%)
@@ -324,11 +324,11 @@ Two scoring types were applied based on the indicator's mathematical nature:
 
 4.4 Canonical URL Scheme
 --------------------------
-  Base URL      : https://iihms.gov.np/fhir
-  Measures      : https://iihms.gov.np/fhir/Measure/{measure-id}
-  Extension     : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
-  Location      : https://iihms.gov.np/fhir/Location/loc-kathmandu
-  Organization  : https://iihms.gov.np/fhir/Organization/org-ntp
+  Base URL      : https://ihims.gov.np/fhir
+  Measures      : https://ihims.gov.np/fhir/Measure/{measure-id}
+  Extension     : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  Location      : https://ihims.gov.np/fhir/Location/loc-kathmandu
+  Organization  : https://ihims.gov.np/fhir/Organization/org-ntp
 
 ================================================================================
 5. PHASE 4 — FHIR TRANSFORMATION AND EXTENSION ENGINEERING (KATHMANDU)
@@ -354,7 +354,7 @@ Two scoring types were applied based on the indicator's mathematical nature:
 
   Sample MeasureReport (BS 2078 Shrawan, New Cases Total):
     ID              : tb-new-cases-total-kathmandu-2078-shrawan
-    Measure         : https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-total
+    Measure         : https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-total
     Period start    : 2021-07-16 (Gregorian)
     Period end      : 2021-08-15 (Gregorian)
     BS extension    : bs-year=2078, bs-month="Shrawan", fiscal-year="2078/79"
@@ -405,7 +405,7 @@ A custom FHIR extension was designed and applied to every MeasureReport
 to preserve Nepal's Bikram Sambat calendar context within the FHIR Period
 element:
 
-  Extension canonical  : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  Extension canonical  : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
   Applied to           : MeasureReport.period (all 780 resources)
   Sub-extensions:
     bs-year      (valueInteger) : e.g., 2078

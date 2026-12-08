@@ -1,11 +1,11 @@
 {
   "resourceType": "Measure",
   "id": "nepal-tb-pbc-reg",
-  "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-pbc-reg",
+  "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-pbc-reg",
   "identifier": [
     {
       "use": "official",
-      "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+      "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
       "value": "nepal-tb-pbc-reg"
     }
   ],
@@ -15,13 +15,13 @@
   "status": "active",
   "experimental": false,
   "date": "2026-06-04",
-  "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+  "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
   "contact": [
     {
       "telecom": [
         {
           "system": "url",
-          "value": "https://iihms.gov.np"
+          "value": "https://ihims.gov.np"
         }
       ]
     }

@@ -354,7 +354,7 @@ def main():
                 ],
                 "status": "complete",
                 "type": "summary",
-                "measure": f"https://iihms.gov.np/fhir/Measure/{meas_id}",
+                "measure": f"https://ihims.gov.np/fhir/Measure/{meas_id}",
                 "subject": {
                     "reference": "#loc-bagmati",
                     "display": "Bagmati Province"
@@ -367,7 +367,7 @@ def main():
                 "period": {
                     "extension": [
                         {
-                            "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+                            "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
                             "extension": [
                                 {"url": "bs-year", "valueInteger": int(bs_yr)},
                                 {"url": "bs-month", "valueString": bs_mnth.split()[0].strip()},

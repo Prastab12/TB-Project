@@ -1,7 +1,7 @@
 # Tuberculosis Data Standardization & Harmonization Project
 
 ## Overview
-This project processes raw IIHMS TB Data, cleans and harmonizes it, maps it to WHO TB indicators, standardizes it into FHIR Measure/MeasureReport format, and provides gap analysis and analytical dashboards.
+This project processes raw IHIMS TB Data, cleans and harmonizes it, maps it to WHO TB indicators, standardizes it into FHIR Measure/MeasureReport format, and provides gap analysis and analytical dashboards.
 
 ## Architecture
 1. Data Cleaning & Harmonization Layer

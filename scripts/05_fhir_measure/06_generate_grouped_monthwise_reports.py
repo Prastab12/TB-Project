@@ -255,7 +255,7 @@ def main():
                 denom_pop["_count"] = {
                     "extension": [{
                         "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                        "valueCode": "not-reported"
+                        "valueCode": "unknown"
                     }]
                 }
             else:
@@ -273,7 +273,7 @@ def main():
                 num_pop["_count"] = {
                     "extension": [{
                         "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                        "valueCode": "not-reported"
+                        "valueCode": "unknown"
                     }]
                 }
             else:
@@ -289,7 +289,7 @@ def main():
                 measure_score_obj["_value"] = {
                     "extension": [{
                         "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                        "valueCode": "not-reported"
+                        "valueCode": "unknown"
                     }]
                 }
             else:
@@ -301,7 +301,7 @@ def main():
                 "contained": CONTAINED_RESOURCES,
                 "status": "complete",
                 "type": "summary",
-                "measure": f"https://iihms.gov.np/fhir/Measure/{meas_id}",
+                "measure": f"https://ihims.gov.np/fhir/Measure/{meas_id}",
                 "subject": {
                     "reference": "#loc-kathmandu",
                     "display": "Kathmandu District, Nepal"
@@ -314,7 +314,7 @@ def main():
                 "period": {
                     "extension": [
                         {
-                            "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+                            "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
                             "extension": [
                                 {"url": "bs-year", "valueInteger": bs_yr},
                                 {"url": "bs-month", "valueString": clean_mnth},
@@ -348,7 +348,7 @@ def main():
             "type": "collection",
             "entry": [
                 {
-                    "fullUrl": f"https://iihms.gov.np/fhir/MeasureReport/{mr['id']}",
+                    "fullUrl": f"https://ihims.gov.np/fhir/MeasureReport/{mr['id']}",
                     "resource": mr
                 } for mr in measure_reports
             ]

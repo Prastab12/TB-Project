@@ -1,7 +1,7 @@
 ================================================================================
    PROJECT COMPLETION REPORT
    TB Data Integration and FHIR Transformation for Kathmandu District, Nepal
-   Integrated Health Information Management System (IIHMS)
+   Integrated Health Information Management Section (IHIMS)
 ================================================================================
 
 Submitted by   : Prastab Paudel
@@ -17,7 +17,7 @@ ABSTRACT
 
 This project systematically transforms five years of raw tuberculosis (TB)
 surveillance data from Kathmandu District, Nepal — sourced from the Integrated
-Health Information Management System (IIHMS) — into a standards-compliant HL7
+Health Information Management System (IHIMS) — into a standards-compliant HL7
 FHIR R4 interoperable data layer. The work is structured across four completed
 phases: (1) Data Ingestion and Quality Assessment, (2) Data Cleaning and
 Standardisation, (3) HL7 FHIR Architectural Mapping, and (4) FHIR Transformation
@@ -53,7 +53,7 @@ Tuberculosis (TB) remains a significant public health challenge in Nepal, with
 the country classified among the 30 high-burden TB nations globally. The
 National Tuberculosis Programme (NTP) under the Ministry of Health and Population
 (MoHP) collects monthly aggregate TB surveillance data through DHIS2, stored
-within IIHMS. However, this data exists in proprietary flat-file formats that
+within IHIMS. However, this data exists in proprietary flat-file formats that
 lack interoperability with global health information exchange standards.
 
 The primary objective of this project is to bridge the gap between Nepal's
@@ -62,7 +62,7 @@ interoperability standard, enabling machine-readable, semantically annotated,
 and internationally exchangeable TB performance reporting.
 
 Core objectives:
-  - Ingest, profile, and assess the quality of five years of IIHMS TB data
+  - Ingest, profile, and assess the quality of five years of IHIMS TB data
   - Apply a reproducible, auditable data cleaning pipeline
   - Design a formal DHIS2-to-FHIR mapping architecture for TB indicators
   - Generate 780 FHIR R4 MeasureReport resources for Kathmandu District
@@ -78,7 +78,7 @@ Core objectives:
 ------------------------
   Source File    : Data.xlsx
   Format         : Microsoft Excel (.xlsx), single sheet "Data Set"
-  Publisher      : Integrated Health Information Management System (IIHMS)
+  Publisher      : Integrated Health Information Management Section (IHIMS)
   Origin System  : DHIS2 aggregate data exports (NTP monthly reporting)
   File Size      : 0.14 MB
 
@@ -199,7 +199,7 @@ CONSISTENCY CHECKS:
               the absence of the "Completed" treatment category in the
               source schema). 12 rows show over-reporting: the sum of
               subset outcomes strictly exceeds pbc_reg. These 12 rows
-              represent raw data entry errors at the IIHMS level and
+              represent raw data entry errors at the IHIMS level and
               are formally flagged.
 
 EPIDEMIOLOGICAL PLAUSIBILITY:
@@ -402,11 +402,11 @@ Two distinct FHIR scoring types were applied based on indicator semantics:
 
 5.4 Canonical URL Scheme
 --------------------------
-  Base URL       : https://iihms.gov.np/fhir
-  Measure        : https://iihms.gov.np/fhir/Measure/{measure-id}
-  Extension      : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
-  Organization   : https://iihms.gov.np/fhir/Organization/org-ntp
-  Location       : https://iihms.gov.np/fhir/Location/loc-kathmandu
+  Base URL       : https://ihims.gov.np/fhir
+  Measure        : https://ihims.gov.np/fhir/Measure/{measure-id}
+  Extension      : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  Organization   : https://ihims.gov.np/fhir/Organization/org-ntp
+  Location       : https://ihims.gov.np/fhir/Location/loc-kathmandu
 
 5.5 Phase 3 Outputs
 --------------------
@@ -427,7 +427,7 @@ Scripts:
 in JSON format and deposited to fhir/measures/measures/.
 
 Each Measure resource includes:
-  - Canonical URL           : https://iihms.gov.np/fhir/Measure/{id}
+  - Canonical URL           : https://ihims.gov.np/fhir/Measure/{id}
   - Publisher               : National Tuberculosis Programme (NTP)
   - FHIR Version            : 4.0.1
   - Status                  : active
@@ -472,7 +472,7 @@ Sample resource (tb-new-cases-total-kathmandu-2078-shrawan):
 6.3 Data Absent Reason (DAR) Implementation
 ---------------------------------------------
 Under-reported months — BS 2078 Baishak, Jestha, and Asar — were identified
-as months where DHIS2/IIHMS source data was not collected, yielding zeroes
+as months where DHIS2/IHIMS source data was not collected, yielding zeroes
 in the raw CSV. These are methodologically distinct from true-zero reporting
 and require explicit annotation per HL7 FHIR R4 standards.
 
@@ -496,7 +496,7 @@ Implementation:
 A custom FHIR extension was engineered to preserve Bikram Sambat calendar
 context alongside mandatory Gregorian ISO 8601 period dates.
 
-Extension canonical : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+Extension canonical : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
 Applied to          : MeasureReport.period (all 780 resources)
 
 Sub-extensions:
@@ -619,7 +619,7 @@ The dashboard connects to the FastAPI FHIR server and renders:
 ------------------------------------------
 
   DATA ARTIFACTS:
-  ├── data/raw/Data.xlsx                            Source IIHMS file
+  ├── data/raw/Data.xlsx                            Source IHIMS file
   ├── data/cleaned/cleaned_data.csv                 Post-ingestion clean
   ├── data/harmonized/harmonized_tb_data.csv        780 rows × 49 cols (all 13 districts)
   └── data/final/final_cleaned_data.csv             60 rows × 18 cols (Kathmandu only)
@@ -683,7 +683,7 @@ The dashboard connects to the FastAPI FHIR server and renders:
   3. Arithmetic Over-Reporting (12 rows):
      12 district-month records where the sum of outcome categories
      (cured + failed + died + ltfu + not_eval) exceeds the registered
-     cohort (pbc_reg). These are identified as IIHMS-level data entry
+     cohort (pbc_reg). These are identified as IHIMS-level data entry
      errors. They have been flagged but not modified, as correction
      requires authoritative source verification from NTP.
 
@@ -703,7 +703,7 @@ The dashboard connects to the FastAPI FHIR server and renders:
 ================================================================================
 
 This project successfully delivers a reproducible, standards-compliant pipeline
-that transforms five years of Nepal's IIHMS tuberculosis surveillance data into
+that transforms five years of Nepal's IHIMS tuberculosis surveillance data into
 HL7 FHIR R4 interoperable resources for Kathmandu District.
 
 The four completed phases address the full data lifecycle from raw DHIS2 export

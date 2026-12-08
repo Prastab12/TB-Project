@@ -10,7 +10,7 @@
   "timestamp": "2026-05-22T09:18:28Z",
   "entry": [
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-total",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-total",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-new-cases-total",
@@ -19,11 +19,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-total",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-total",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-new-cases-total"
           }
         ],
@@ -33,13 +33,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -96,7 +96,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-female",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-female",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-new-cases-female",
@@ -105,11 +105,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-female",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-female",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-new-cases-female"
           }
         ],
@@ -119,13 +119,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -182,7 +182,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-male",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-male",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-new-cases-male",
@@ -191,11 +191,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-male",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-male",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-new-cases-male"
           }
         ],
@@ -205,13 +205,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -268,7 +268,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-total",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-total",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-relapse-total",
@@ -277,11 +277,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-total",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-total",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-relapse-total"
           }
         ],
@@ -291,13 +291,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -354,7 +354,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-female",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-female",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-relapse-female",
@@ -363,11 +363,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-female",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-female",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-relapse-female"
           }
         ],
@@ -377,13 +377,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -440,7 +440,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-male",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-male",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-relapse-male",
@@ -449,11 +449,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-male",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-male",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-relapse-male"
           }
         ],
@@ -463,13 +463,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -526,7 +526,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-total-tb-notified",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-total-tb-notified",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-total-tb-notified",
@@ -535,11 +535,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-total-tb-notified",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-total-tb-notified",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-total-tb-notified"
           }
         ],
@@ -549,13 +549,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -612,7 +612,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-pbc-reg",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-pbc-reg",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-pbc-reg",
@@ -621,11 +621,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-pbc-reg",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-pbc-reg",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-pbc-reg"
           }
         ],
@@ -635,13 +635,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -682,7 +682,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-cured",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-cured",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-cured",
@@ -691,11 +691,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-cured",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-cured",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-cured"
           }
         ],
@@ -705,13 +705,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -761,7 +761,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-failed",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-failed",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-failed",
@@ -770,11 +770,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-failed",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-failed",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-failed"
           }
         ],
@@ -784,13 +784,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -840,7 +840,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-died",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-died",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-died",
@@ -849,11 +849,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-died",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-died",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-died"
           }
         ],
@@ -863,13 +863,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -919,7 +919,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-ltfu",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-ltfu",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-ltfu",
@@ -928,11 +928,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-ltfu",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-ltfu",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-ltfu"
           }
         ],
@@ -942,13 +942,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }
@@ -998,7 +998,7 @@
       }
     },
     {
-      "fullUrl": "https://iihms.gov.np/fhir/Measure/nepal-tb-not-eval",
+      "fullUrl": "https://ihims.gov.np/fhir/Measure/nepal-tb-not-eval",
       "resource": {
         "resourceType": "Measure",
         "id": "nepal-tb-not-eval",
@@ -1007,11 +1007,11 @@
             "http://hl7.org/fhir/StructureDefinition/Measure"
           ]
         },
-        "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-not-eval",
+        "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-not-eval",
         "identifier": [
           {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
             "value": "nepal-tb-not-eval"
           }
         ],
@@ -1021,13 +1021,13 @@
         "status": "active",
         "experimental": false,
         "date": "2026-05-22",
-        "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+        "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
         "contact": [
           {
             "telecom": [
               {
                 "system": "url",
-                "value": "https://iihms.gov.np"
+                "value": "https://ihims.gov.np"
               }
             ]
           }

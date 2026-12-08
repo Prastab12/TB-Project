@@ -38,7 +38,7 @@ month name, and Nepali fiscal year string.
 - Cohort indicators carry a single `initial-population` and no `measureScore`.
 
 **Data Absent Reason:** For under-reported months (BS 2078 Baishak, Jestha, Asar),
-the `data-absent-reason` extension (`valueCode: not-reported`) replaces the
+the `data-absent-reason` extension (`valueCode: unknown`) replaces the
 `count` and `measureScore.value` fields on affected ratio MeasureReports.
 """
 

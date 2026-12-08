@@ -33,7 +33,7 @@ SECTION A — IQR SENSITIVITY MATRIX
 SECTION B — STRUCTURAL REPORTING GAP DOCUMENTATION
 ======================================================================
 
-  Source    : DHIS2 / IIHMS national platform
+  Source    : DHIS2 / IHIMS national platform
   Gap scope : Baishak 2078, Jestha 2078, Asar 2078  (BS calendar Q4)
   Gregorian : April 16 – July 15, 2021
 

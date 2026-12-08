@@ -16,7 +16,7 @@ Months are listed in calendar order (Baishak = month 1).
 Nepal's fiscal year starts from Shrawan (month 4).
 """
 
-* ^url           = "https://iihms.gov.np/fhir/CodeSystem/bs-month-codes"
+* ^url           = "https://ihims.gov.np/fhir/CodeSystem/bs-month-codes"
 * ^status        = #active
 * ^content       = #complete
 * ^caseSensitive = true
@@ -49,6 +49,6 @@ NepaliCalendarPeriod. MeasureReport.period extension instances store
 the month as a string matching one of these codes.
 """
 
-* ^url    = "https://iihms.gov.np/fhir/ValueSet/bs-month-valueset"
+* ^url    = "https://ihims.gov.np/fhir/ValueSet/bs-month-valueset"
 * ^status = #active
 * include codes from system BSMonthCS

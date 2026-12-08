@@ -27,7 +27,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-cured
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-cured
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -53,7 +53,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-died
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-died
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -79,7 +79,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-failed
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-failed
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -105,7 +105,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-ltfu
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-ltfu
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -131,7 +131,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-female
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-female
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -159,7 +159,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-male
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-male
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -187,7 +187,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-total
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-total
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -215,7 +215,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-not-eval
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-not-eval
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -241,7 +241,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-pbc-reg
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-pbc-reg
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -267,7 +267,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-female
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-female
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -295,7 +295,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-male
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-male
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -323,7 +323,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-total
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-total
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -351,7 +351,7 @@ SECTION 1 — MEASURE DEFINITION FILES
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-total-tb-notified
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-total-tb-notified
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -391,7 +391,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-total
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-total
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -418,7 +418,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-female
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-female
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -445,7 +445,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-male
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-male
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -472,7 +472,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-total
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-total
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -499,7 +499,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-female
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-female
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -526,7 +526,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-male
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-male
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -553,7 +553,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-total-tb-notified
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-total-tb-notified
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -580,7 +580,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-pbc-reg
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-pbc-reg
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -605,7 +605,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-cured
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-cured
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -630,7 +630,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-failed
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-failed
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -655,7 +655,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-died
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-died
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -680,7 +680,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-ltfu
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-ltfu
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -705,7 +705,7 @@ SECTION 2 — MEASURES BUNDLE (bundle-all-measures.json)
     [PASS] Required field 'group' present
     [PASS] resourceType = 'Measure'
     [PASS] status = 'active'
-    [PASS] url canonical: https://iihms.gov.np/fhir/Measure/nepal-tb-not-eval
+    [PASS] url canonical: https://ihims.gov.np/fhir/Measure/nepal-tb-not-eval
     [PASS] meta.profile present
     [PASS] identifier present
     [PASS] scoring.system = 'http://terminology.hl7.org/CodeSystem/measure-scoring'
@@ -1662,7 +1662,7 @@ VALIDATION SUMMARY
     Checks passed  : 77368
     Errors         : 0
     Warnings       : 0
-    DAR entries    : 22  (data-absent-reason, not-reported)
+    DAR entries    : 22  (data-absent-reason, unknown)
 
   RESULT: ALL CHECKS PASSED
   STATUS: Ready for external HAPI FHIR R4 validation

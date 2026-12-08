@@ -1,7 +1,7 @@
 ================================================================================
      KATHMANDU DISTRICT — COMPLETE TB DATA INTEGRATION PROJECT REPORT
      Phase 1 through Phase 5 | FHIR R4 Implementation Guide
-     Integrated Health Information Management System (IIHMS), Nepal
+     Integrated Health Information Management Section (IHIMS), Nepal
 ================================================================================
 
 Prepared by       : Prastab Paudel
@@ -12,8 +12,8 @@ Reporting Period  : Bikram Sambat (BS) 2078 Baishak – 2082 Asar
                     (Gregorian: April 2021 – July 2025, approximately)
 Report Date       : 2026-05-24
 FHIR Version      : R4 (4.0.1)
-IG Canonical URL  : https://iihms.gov.np/fhir
-IG Package ID     : iihms.nepal.tb v1.0.0 (STU1)
+IG Canonical URL  : https://ihims.gov.np/fhir
+IG Package ID     : ihims.nepal.tb v1.0.0 (STU1)
 Note              : This report covers Kathmandu District exclusively across
                     all five project phases. No existing source files, scripts,
                     or prior reports were modified to produce this document.
@@ -95,7 +95,7 @@ District Name           : Kathmandu
 Province                : Bagmati Province, Nepal
 Administrative Level    : District (Level 3)
 FHIR Location ID        : loc-kathmandu
-FHIR Canonical          : https://iihms.gov.np/fhir/Location/loc-kathmandu
+FHIR Canonical          : https://ihims.gov.np/fhir/Location/loc-kathmandu
 FHIR physicalType       : jdn (Jurisdiction) — HL7 location-physical-type
 Reporting Body          : National Tuberculosis Programme (NTP), Nepal
 Parent Organization     : Ministry of Health and Population (MoHP), Nepal
@@ -117,7 +117,7 @@ Data Coverage Summary:
   Under-reported months   : 3 (BS 2078 Baishak, Jestha, Asar — 5.0%)
   Indicators tracked      : 13 (7 notification + 6 treatment outcome)
   FHIR MeasureReports     : 780 total (13 indicators × 60 months)
-  Source system           : DHIS2 / IIHMS national platform
+  Source system           : DHIS2 / IHIMS national platform
   Data origin             : MoHP DHIS2 export → Data.xlsx
 
 ================================================================================
@@ -127,7 +127,7 @@ Data Coverage Summary:
 2.1 Source Data and Extraction
 --------------------------------
 The primary data source was Data.xlsx, exported from Nepal's national DHIS2
-platform (IIHMS — Integrated Health Information Management System) maintained
+platform (IHIMS — Integrated Health Information Management Section) maintained
 by the Ministry of Health and Population. The spreadsheet contained aggregate
 monthly TB reporting data for all 13 districts of Bagmati Province plus
 provincial aggregate rows.
@@ -147,7 +147,7 @@ provincial aggregate rows.
 -----------------------------
 All missingness in Kathmandu's 60-row dataset originates from a single,
 temporally concentrated structural event: three under-reported months in
-BS 2078 (Baishak, Jestha, Asar) during which DHIS2/IIHMS data collection
+BS 2078 (Baishak, Jestha, Asar) during which DHIS2/IHIMS data collection
 for Kathmandu District was not operational.
 
   Perfectly complete rows           : 57 of 60 (95.0%)
@@ -395,15 +395,15 @@ COHORT INDICATORS — 6 Annual Treatment Outcome Measures:
 
 4.4 Canonical URL Scheme
 --------------------------
-  Base URL              : https://iihms.gov.np/fhir
-  Measure resources     : https://iihms.gov.np/fhir/Measure/{measure-id}
-  MeasureReport profile : https://iihms.gov.np/fhir/StructureDefinition/tb-measure-report
-  Measure profile       : https://iihms.gov.np/fhir/StructureDefinition/tb-measure
-  BS extension          : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
-  Location canonical    : https://iihms.gov.np/fhir/Location/loc-kathmandu
-  Reporter canonical    : https://iihms.gov.np/fhir/Organization/org-ntp
-  BS CodeSystem         : https://iihms.gov.np/fhir/CodeSystem/bs-month-codes
-  BS ValueSet           : https://iihms.gov.np/fhir/ValueSet/bs-month-valueset
+  Base URL              : https://ihims.gov.np/fhir
+  Measure resources     : https://ihims.gov.np/fhir/Measure/{measure-id}
+  MeasureReport profile : https://ihims.gov.np/fhir/StructureDefinition/tb-measure-report
+  Measure profile       : https://ihims.gov.np/fhir/StructureDefinition/tb-measure
+  BS extension          : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  Location canonical    : https://ihims.gov.np/fhir/Location/loc-kathmandu
+  Reporter canonical    : https://ihims.gov.np/fhir/Organization/org-ntp
+  BS CodeSystem         : https://ihims.gov.np/fhir/CodeSystem/bs-month-codes
+  BS ValueSet           : https://ihims.gov.np/fhir/ValueSet/bs-month-valueset
 
 4.5 Reference Architecture
 ----------------------------
@@ -449,7 +449,7 @@ by FHIR servers and are inappropriate for shared institutional entities.
 
   Sample MeasureReport — BS 2078 Shrawan, New Cases Total (Ratio):
     ID           : tb-new-cases-total-kathmandu-2078-shrawan
-    Measure      : https://iihms.gov.np/fhir/Measure/nepal-tb-new-cases-total
+    Measure      : https://ihims.gov.np/fhir/Measure/nepal-tb-new-cases-total
     Period start : 2021-07-16 (Gregorian)
     Period end   : 2021-08-15 (Gregorian)
     BS extension : bs-year=2078, bs-month="Shrawan", fiscal-year="2078/79"
@@ -459,7 +459,7 @@ by FHIR servers and are inappropriate for shared institutional entities.
 
   Sample MeasureReport — BS 2078 Shrawan, Cured (Cohort):
     ID           : tb-cured-kathmandu-2078-shrawan
-    Measure      : https://iihms.gov.np/fhir/Measure/nepal-tb-cured
+    Measure      : https://ihims.gov.np/fhir/Measure/nepal-tb-cured
     Period start : 2021-07-16 (Gregorian)
     Period end   : 2021-08-15 (Gregorian)
     Population   : initial-population, count=840 (patients cured)
@@ -470,7 +470,7 @@ by FHIR servers and are inappropriate for shared institutional entities.
 A custom FHIR R4 extension was designed to carry Nepal's Bikram Sambat calendar
 metadata alongside mandatory Gregorian ISO 8601 dates in every MeasureReport.
 
-  Extension URL  : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  Extension URL  : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
   Context        : Applied to MeasureReport.period (FHIR Period type)
   Applied to     : All 780 MeasureReport resources
 
@@ -623,7 +623,7 @@ be represented in FHIR. An IG is simultaneously machine-readable (FHIR JSON
 StructureDefinitions, CodeSystems, ValueSets) and human-readable (HTML website
 with full artifact documentation).
 
-  IG Package ID     : iihms.nepal.tb
+  IG Package ID     : ihims.nepal.tb
   Version           : 1.0.0
   Status            : STU1 (Standard for Trial Use 1)
   FHIR Version      : R4 (4.0.1)
@@ -663,8 +663,8 @@ File: ig/sushi-config.yaml
 The sushi-config.yaml is the master configuration file for SUSHI and the IG
 Publisher. It defines all IG identity metadata and compilation settings.
 
-  id            : iihms.nepal.tb
-  canonical     : https://iihms.gov.np/fhir
+  id            : ihims.nepal.tb
+  canonical     : https://ihims.gov.np/fhir
   name          : NepalTBImplementationGuide
   title         : Nepal NTP TB FHIR R4 Implementation Guide
   description   : FHIR R4 IG for Nepal NTP aggregate monthly district-level
@@ -676,7 +676,7 @@ Publisher. It defines all IG identity metadata and compilation settings.
   releaseLabel  : STU1
   license       : CC0-1.0
   jurisdiction  : urn:iso:std:iso:3166#NP "Nepal"
-  publisher     : IIHMS, Nepal (https://iihms.gov.np)
+  publisher     : IHIMS, Nepal (https://ihims.gov.np)
 
 Documentation pages:
   index.md       → Home: background, scope, architecture, key profiles
@@ -706,19 +706,19 @@ All canonical URLs are centralised as FSH aliases to avoid hard-coded strings.
   $ImpNotation    → http://terminology.hl7.org/CodeSystem/measure-improvement-notation
   $LocPhysType    → http://terminology.hl7.org/CodeSystem/location-physical-type
   $DAR            → http://hl7.org/fhir/StructureDefinition/data-absent-reason
-  $NepaliPeriod   → https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
-  $BSMonthCS      → https://iihms.gov.np/fhir/CodeSystem/bs-month-codes
-  $BSMonthVS      → https://iihms.gov.np/fhir/ValueSet/bs-month-valueset
-  $NamingOrg      → https://iihms.gov.np/fhir/NamingSystem/organization-id
-  $NamingLoc      → https://iihms.gov.np/fhir/NamingSystem/location-id
-  $NamingMeasure  → https://iihms.gov.np/fhir/NamingSystem/measure-identifiers
+  $NepaliPeriod   → https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  $BSMonthCS      → https://ihims.gov.np/fhir/CodeSystem/bs-month-codes
+  $BSMonthVS      → https://ihims.gov.np/fhir/ValueSet/bs-month-valueset
+  $NamingOrg      → https://ihims.gov.np/fhir/NamingSystem/organization-id
+  $NamingLoc      → https://ihims.gov.np/fhir/NamingSystem/location-id
+  $NamingMeasure  → https://ihims.gov.np/fhir/NamingSystem/measure-identifiers
 
 6.4 BS Month CodeSystem and ValueSet
 --------------------------------------
 File: ig/input/fsh/extensions/NepaliMonths.fsh
 
 CodeSystem BSMonthCS (bs-month-codes):
-  URL           : https://iihms.gov.np/fhir/CodeSystem/bs-month-codes
+  URL           : https://ihims.gov.np/fhir/CodeSystem/bs-month-codes
   Status        : active | Content: complete | Count: 12 | Case-sensitive: true
   Codes (in calendar order):
     #Baishak  — 1st BS month (~mid-Apr to mid-May, Gregorian month 4)
@@ -735,7 +735,7 @@ CodeSystem BSMonthCS (bs-month-codes):
     #Chaitra  — 12th BS month (~mid-Mar to mid-Apr, Gregorian month 3)
 
 ValueSet BSMonthVS (bs-month-valueset):
-  URL           : https://iihms.gov.np/fhir/ValueSet/bs-month-valueset
+  URL           : https://ihims.gov.np/fhir/ValueSet/bs-month-valueset
   Status        : active
   Content       : All 12 codes from BSMonthCS
 
@@ -753,7 +753,7 @@ Compiled to: StructureDefinition-nepali-fiscal-period.json
   ID           : nepali-fiscal-period
   Title        : Nepali Calendar Period
   Context      : Period (applied to MeasureReport.period)
-  Canonical    : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  Canonical    : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
 
 Sub-extensions (all 1..1 Must Support):
 
@@ -779,7 +779,7 @@ FHIR artifact with a canonical URL and full HTML documentation page.
 6.6 Profile: TBMeasure
 ------------------------
 File: ig/input/fsh/profiles/TBMeasure.fsh
-Canonical: https://iihms.gov.np/fhir/StructureDefinition/tb-measure
+Canonical: https://ihims.gov.np/fhir/StructureDefinition/tb-measure
 
 Parent resource : Measure (FHIR R4)
 Purpose         : Defines the mandatory structure for all 13 TB indicator
@@ -810,7 +810,7 @@ SUSHI compilation: 0 errors, 0 warnings
 6.7 Profile: TBMeasureReport
 ------------------------------
 File: ig/input/fsh/profiles/TBMeasureReport.fsh
-Canonical: https://iihms.gov.np/fhir/StructureDefinition/tb-measure-report
+Canonical: https://ihims.gov.np/fhir/StructureDefinition/tb-measure-report
 
 Parent resource : MeasureReport (FHIR R4)
 Purpose         : Defines the mandatory structure for all 780 TB aggregate
@@ -1022,7 +1022,7 @@ Build sequence completed successfully:
   Snapshots          : Generated for all StructureDefinitions
   HTML artifacts     : Generated for all profiles, extensions, instances, examples
   Jekyll             : Executed in 0.403 seconds; index.html and indicators.html rendered
-  IG package         : iihms.nepal.tb#dev installed to package cache
+  IG package         : ihims.nepal.tb#dev installed to package cache
   Output zip         : ig/output/full-ig.zip
   NPM package        : ig/output/package-combined.tgz
 
@@ -1065,9 +1065,9 @@ All 22 errors fall into the following categories:
 
 Category A — Publication infrastructure (4 errors):
   Source  : IG Publisher attempts to fetch package-list from the IG's
-            canonical URL (https://iihms.gov.np/fhir) to compare versions.
-  Message : "Error fetching package-list from https://iihms.gov.np/fhir"
-  Cause   : Domain iihms.gov.np is not yet deployed/live.
+            canonical URL (https://ihims.gov.np/fhir) to compare versions.
+  Message : "Error fetching package-list from https://ihims.gov.np/fhir"
+  Cause   : Domain ihims.gov.np is not yet deployed/live.
   Impact  : Zero impact on profile correctness or data validity.
   Fix     : Resolves automatically when the production domain is deployed.
 
@@ -1355,7 +1355,7 @@ PROJECT SCOPE:
   BS calendar months tracked     : 60
 
 SOURCE DATA:
-  Source system                  : DHIS2 / IIHMS MoHP Nepal
+  Source system                  : DHIS2 / IHIMS MoHP Nepal
   Source file                    : Data.xlsx
   Raw rows in Data.xlsx          : 840
   Kathmandu rows extracted       : 60
@@ -1447,7 +1447,7 @@ transformation.
 Phase 3: A well-reasoned FHIR Clinical Reasoning Module architecture using
 Measure (definitions) and MeasureReport (instances), with ratio scoring for
 7 notification indicators and cohort scoring for 6 treatment outcome indicators,
-all referenced through a consistent canonical URL scheme under iihms.gov.np.
+all referenced through a consistent canonical URL scheme under ihims.gov.np.
 
 Phase 4: Complete generation of 780 type-safe FHIR R4 MeasureReport resources,
 each carrying a custom NepaliCalendarPeriod extension preserving BS year, month,
