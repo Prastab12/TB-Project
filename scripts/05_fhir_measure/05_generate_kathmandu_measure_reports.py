@@ -262,7 +262,7 @@ def main():
                 "contained": CONTAINED_RESOURCES,
                 "status": "complete",
                 "type": "summary",
-                "measure": f"https://iihms.gov.np/fhir/Measure/{meas_id}",
+                "measure": f"https://ihims.gov.np/fhir/Measure/{meas_id}",
                 "subject": {
                     "reference": "#loc-kathmandu",
                     "display": "Kathmandu District, Nepal"
@@ -275,7 +275,7 @@ def main():
                 "period": {
                     "extension": [
                         {
-                            "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+                            "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
                             "extension": [
                                 {"url": "bs-year", "valueInteger": bs_yr},
                                 {"url": "bs-month", "valueString": clean_mnth},

@@ -11,7 +11,7 @@ REPORT_FILE  = "outputs/reports/06_FHIR_Measure_Standardisation_Report.txt"
 # Rows 1-3 (chron_order 1, 2, 3) are Baishak/Jestha/Asar 2078 —
 # sex and age columns were zero-filled from NaN. Indicators that depend
 # on those columns must be set to NaN so FHIR MeasureReports can apply
-# data-absent-reason: not-reported instead of a false zero.
+# data-absent-reason: unknown instead of a false zero.
 GAP_ORDERS = {1, 2, 3}
 
 
@@ -190,7 +190,7 @@ def write_report(df, indicator_cols, mapping_df):
     L.append("=" * 80)
     L.append("PHASE 3: FHIR MEASURE STANDARDISATION REPORT")
     L.append("=" * 80)
-    L.append("Integrated Health Information Management System (IIHMS) | Nepal")
+    L.append("Integrated Health Information Management Section (IHIMS) | Nepal")
     L.append(f"Date Generated : {today}")
     L.append(f"District       : Kathmandu")
     L.append(f"Reporting Period: BS 2078 Baishak – BS 2082 Chaitra (60 months)")
@@ -215,7 +215,7 @@ def write_report(df, indicator_cols, mapping_df):
     L.append("  Months Baishak / Jestha / Asar 2078 have no sex or age data in the source.")
     L.append("  Indicator columns that depend on sex/age are set to NaN in harmonized_tb_data.csv.")
     L.append("  In Phase 4 MeasureReports these NaN values will be encoded as:")
-    L.append('  data-absent-reason: "not-reported" per HL7 FHIR R4 specification.')
+    L.append('  data-absent-reason: "unknown" per HL7 FHIR R4 specification.')
     L.append("")
 
     L.append("-" * 80)

@@ -30,7 +30,7 @@ def main():
         "id": "nepal-tb-measures-bundle",
         "identifier": {
             "use": "official",
-            "system": "https://iihms.gov.np/fhir/NamingSystem/bundle-identifiers",
+            "system": "https://ihims.gov.np/fhir/NamingSystem/bundle-identifiers",
             "value": "nepal-tb-measures-bundle"
         },
         "type": "collection",

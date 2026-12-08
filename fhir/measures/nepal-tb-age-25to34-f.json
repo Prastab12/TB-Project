@@ -1,11 +1,11 @@
 {
   "resourceType": "Measure",
   "id": "nepal-tb-age-25to34-f",
-  "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-age-25to34-f",
+  "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-age-25to34-f",
   "identifier": [
     {
       "use": "official",
-      "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+      "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
       "value": "nepal-tb-age-25to34-f"
     }
   ],
@@ -15,18 +15,18 @@
   "status": "active",
   "experimental": false,
   "date": "2026-06-04",
-  "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+  "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
   "contact": [
     {
       "telecom": [
         {
           "system": "url",
-          "value": "https://iihms.gov.np"
+          "value": "https://ihims.gov.np"
         }
       ]
     }
   ],
-  "description": "Monthly new TB cases among female patients aged 25\u201334 years. Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+  "description": "Monthly new TB cases among female patients aged 25\u201334 years. Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
   "scoring": {
     "coding": [
       {

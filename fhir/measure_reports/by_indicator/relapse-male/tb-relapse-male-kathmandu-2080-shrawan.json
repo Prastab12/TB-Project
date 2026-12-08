@@ -8,7 +8,7 @@
   },
   "status": "complete",
   "type": "summary",
-  "measure": "https://iihms.gov.np/fhir/Measure/nepal-tb-relapse-male",
+  "measure": "https://ihims.gov.np/fhir/Measure/nepal-tb-relapse-male",
   "subject": {
     "reference": "#loc-kathmandu",
     "display": "Kathmandu District, Nepal"
@@ -21,7 +21,7 @@
   "period": {
     "extension": [
       {
-        "url": "https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
+        "url": "https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period",
         "extension": [
           {
             "url": "bs-year",

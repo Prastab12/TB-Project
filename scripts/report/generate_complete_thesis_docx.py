@@ -972,7 +972,7 @@ def build():
     r.para(
         "For the 72 cells where sex/age data is absent, the population "
         "count is set to null and the HL7 DAR extension applies "
-        "valueCode: not-reported.")
+        "valueCode: unknown.")
     r.add_image(os.path.join(P1_DIR, "p4_complete_vs_dar_treemap.png"),
                 "Figure 9.2 -- Treemap: 1,848 complete MRs vs. 72 DAR-encoded MRs")
     r.heading("9.4 FHIR Validation Results", level=2)

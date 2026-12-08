@@ -9,7 +9,7 @@
 //   period.end   = {g_year'}-{g_month+1}-15
 //
 // Canonical URL (matches all existing MeasureReport resources):
-//   https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+//   https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
 // ─────────────────────────────────────────────────────────────────────────────
 
 Extension: NepaliCalendarPeriod
@@ -44,7 +44,7 @@ to FY {year}/{year+1 mod 100}; months Baishak–Asar belong to FY {year-1}/{year
 
 // ── bs-month ──────────────────────────────────────────────────────────────────
 * extension[bs-month] ^short      = "Bikram Sambat month name"
-* extension[bs-month] ^definition = "The BS month name as a string. Allowed values (calendar order): Baishak | Jestha | Asar | Shrawan | Bhadra | Ashwin | Kartik | Mangsir | Poush | Magh | Falgun | Chaitra. See ValueSet https://iihms.gov.np/fhir/ValueSet/bs-month-valueset."
+* extension[bs-month] ^definition = "The BS month name as a string. Allowed values (calendar order): Baishak | Jestha | Asar | Shrawan | Bhadra | Ashwin | Kartik | Mangsir | Poush | Magh | Falgun | Chaitra. See ValueSet https://ihims.gov.np/fhir/ValueSet/bs-month-valueset."
 * extension[bs-month].value[x] only string
 
 // ── fiscal-year ───────────────────────────────────────────────────────────────

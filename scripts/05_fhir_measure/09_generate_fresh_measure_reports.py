@@ -22,7 +22,7 @@ BUNDLES_DIR = os.path.join(OUTPUT_BASE, "bundles")
 REPORT_OUT  = os.path.join(BASE, "outputs", "reports",
                             "07_FHIR_MeasureReport_Generation_Report.txt")
 
-FHIR_BASE   = "https://iihms.gov.np/fhir"
+FHIR_BASE   = "https://ihims.gov.np/fhir"
 DENOM_COL   = "district_pop_mid_year_cbs"
 
 # ── Variable catalogue ────────────────────────────────────────────────────────
@@ -70,7 +70,7 @@ GAP_MONTHS = {("2078", "Baishak"), ("2078", "Jestha"), ("2078", "Asar")}
 
 # ── FHIR constants ────────────────────────────────────────────────────────────
 DAR_EXT     = [{"url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-                "valueCode": "not-reported"}]
+                "valueCode": "unknown"}]
 POP_SYS     = "http://terminology.hl7.org/CodeSystem/measure-population"
 UCUM_SYS    = "http://unitsofmeasure.org"
 NCP_EXT_URL = f"{FHIR_BASE}/StructureDefinition/nepali-fiscal-period"
@@ -264,7 +264,7 @@ def write_report(stats, now_str):
     L.append("=" * 80)
     L.append("PHASE 4: FHIR R4 MEASUREREPORT GENERATION REPORT")
     L.append("=" * 80)
-    L.append("Project    : IIHMS TB Data Standardization | Kathmandu District, Nepal")
+    L.append("Project    : IHIMS TB Data Standardization | Kathmandu District, Nepal")
     L.append(f"Generated  : {today}")
     L.append(f"FHIR Ver   : R4 (4.0.1)")
     L.append("Status     : COMPLETE")
@@ -278,7 +278,7 @@ def write_report(stats, now_str):
     L.append(f"  MeasureReport files     : {stats['total_reports']}  (by_indicator/)")
     L.append(f"  Per-variable bundles    : {stats['var_bundles']}  (bundles/)")
     L.append(f"  Master bundle           : 1  (bundle-all.json)")
-    L.append(f"  DAR entries (not-reported): {stats['dar_count']}  "
+    L.append(f"  DAR entries (unknown): {stats['dar_count']}  "
              f"(24 gap-affected variables × 3 months)")
     L.append("")
     L.append("-" * 80)

@@ -12,7 +12,7 @@ Architectural rules:
   - Ratio indicators  → numerator + denominator populations + measureScore.
   - Cohort indicators → initial-population only, no measureScore.
   - Under-reported months (BS 2078 Baishak / Jestha / Asar) and any empty
-    CSV cell trigger FHIR Data Absent Reason (not-reported) on the affected
+    CSV cell trigger FHIR Data Absent Reason (unknown) on the affected
     population._count and measureScore._value fields.
 
 Usage:
@@ -52,7 +52,7 @@ OUT_ALL     = _IG_ROOT / "fhir-output" / "measure-reports" / "by_indicator"
 OUT_EXAMPLES = _IG_ROOT / "input" / "resources"
 
 # ── FHIR canonicals ────────────────────────────────────────────────────────────
-FHIR_BASE       = "https://iihms.gov.np/fhir"
+FHIR_BASE       = "https://ihims.gov.np/fhir"
 PROFILE_MR      = f"{FHIR_BASE}/StructureDefinition/tb-measure-report"
 NEPALI_EXT_URL  = f"{FHIR_BASE}/StructureDefinition/nepali-fiscal-period"
 DAR_URL         = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
@@ -135,8 +135,8 @@ COHORT_INDICATORS = [
 # ── FHIR builder helpers ───────────────────────────────────────────────────────
 
 def _dar_primitive() -> dict:
-    """Primitive extension dict for Data Absent Reason = not-reported."""
-    return {"extension": [{"url": DAR_URL, "valueCode": "not-reported"}]}
+    """Primitive extension dict for Data Absent Reason = unknown."""
+    return {"extension": [{"url": DAR_URL, "valueCode": "unknown"}]}
 
 
 def _pop_code(code: str) -> CodeableConcept:

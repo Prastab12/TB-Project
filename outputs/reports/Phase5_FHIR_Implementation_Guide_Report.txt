@@ -1,14 +1,14 @@
 ================================================================================
        PHASE 5: FHIR IMPLEMENTATION GUIDE — PROJECT REPORT
-       Nepal NTP TB FHIR R4 Implementation Guide (iihms.nepal.tb)
+       Nepal NTP TB FHIR R4 Implementation Guide (ihims.nepal.tb)
        Kathmandu District | BS 2078–2082 | Master's Thesis Project
 ================================================================================
 Report Generated : 2026-06-04
-IG Package ID    : iihms.nepal.tb
+IG Package ID    : ihims.nepal.tb
 IG Version       : 1.0.0 (STU1)
 FHIR Version     : R4 (4.0.1)
-Canonical URL    : https://iihms.gov.np/fhir
-Publisher        : Integrated Health Information Management System (IIHMS), Nepal
+Canonical URL    : https://ihims.gov.np/fhir
+Publisher        : Integrated Health Information Management Section (IHIMS), Nepal
 
 ================================================================================
 SECTION A: PHASE 5 OVERVIEW
@@ -56,7 +56,7 @@ SECTION D: SUSHI BUILD RESULTS
 
   Output (fsh-generated/resources/):
     CodeSystem-bs-month-codes.json
-    ImplementationGuide-iihms.nepal.tb.json
+    ImplementationGuide-ihims.nepal.tb.json
     Location-loc-kathmandu.json
     Organization-org-mohp.json
     Organization-org-ntp.json
@@ -107,7 +107,7 @@ SECTION F: IG PROFILES
 SECTION G: EXTENSION — NepaliCalendarPeriod
 ================================================================================
 
-  URL    : https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period
+  URL    : https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period
   Context: Period element
   Sub-extensions:
     bs-year     (1..1 MS)  integer  — BS year, e.g. 2078

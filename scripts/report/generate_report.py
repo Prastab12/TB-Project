@@ -686,7 +686,7 @@ def build_html():
 
     phase1_html = f"""
 <p>The project begins with ingestion of 60 months of TB surveillance data from the
-<strong>Integrated Information and Health Management System (IIHMS)</strong> DHIS2 platform
+<strong>Integrated Information and Health Management System (IHIMS)</strong> DHIS2 platform
 covering Kathmandu District, Bagmati Province, Nepal — BS 2078 Baishak to BS 2082 Asar
 (April 2021 – July 2025).</p>
 
@@ -903,11 +903,11 @@ NTP reporting cycle follow the BS calendar.</p>
     caption="Table 4.2 — NepaliCalendarPeriod Extension Sub-extensions"
 )}
 
-{info_box("Extension URL: <code>https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period</code> — registered under the IIHMS canonical namespace.", "🔗")}
+{info_box("Extension URL: <code>https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period</code> — registered under the IHIMS canonical namespace.", "🔗")}
 
 <h3>Data-Absent-Reason Encoding</h3>
 <p>Gap months are handled per HL7 FHIR R4 specification using the
-<code>data-absent-reason</code> extension with <code>valueCode: not-reported</code>.
+<code>data-absent-reason</code> extension with <code>valueCode: unknown</code>.
 This preserves referential integrity while signalling that data was not collected —
 never imputed.</p>
 
@@ -935,7 +935,7 @@ every generated resource for syntactic correctness, reference resolution, and da
 FHIR Shorthand (FSH), compiled with SUSHI, and deployed to GitHub Pages via GitHub Actions CI/CD.</p>
 
 {stat_row(
-    stat_card("Package ID", "iihms.nepal.tb", "STU1", PALETTE["primary"]),
+    stat_card("Package ID", "ihims.nepal.tb", "STU1", PALETTE["primary"]),
     stat_card("FHIR Version", "R4 (4.0.1)", ""),
     stat_card("FSH Files", "6", "0 errors, 0 warnings", PALETTE["green"]),
     stat_card("CI/CD", "GitHub Actions", "auto-deploy on push", PALETTE["lightblue"]),
@@ -966,7 +966,7 @@ FHIR Shorthand (FSH), compiled with SUSHI, and deployed to GitHub Pages via GitH
         ["Compile FSH → FHIR JSON","SUSHI","v3.19.0","0 errors, 0 warnings"],
         ["Generate example MRs","Python ETL","3.11","3 example MeasureReport JSONs"],
         ["Build IG HTML","IG Publisher","latest","Full documentation site"],
-        ["Deploy","GitHub Pages","—","Live at iihms.gov.np/fhir/ (via GH Pages)"],
+        ["Deploy","GitHub Pages","—","Live at ihims.gov.np/fhir/ (via GH Pages)"],
     ],
     caption="Table 5.2 — SUSHI Compilation Pipeline"
 )}
@@ -1289,7 +1289,7 @@ code { background: #f1f5f9; border-radius: 4px; padding: 1px 5px;
   <h1>Kathmandu District — TB Surveillance Standardization &amp; Harmonization</h1>
   <div class="subtitle">Phase-wise Project Report · BS 2078–2082 (April 2021 – July 2025)</div>
   <div class="meta">
-    Data Source: Nepal NTP / IIHMS DHIS2 &nbsp;·&nbsp; FHIR R4 Pipeline &nbsp;·&nbsp;
+    Data Source: Nepal NTP / IHIMS DHIS2 &nbsp;·&nbsp; FHIR R4 Pipeline &nbsp;·&nbsp;
     60 months · 32 variables · 1,920 MeasureReport resources &nbsp;·&nbsp;
     Generated: 2026-06-05
   </div>
@@ -1312,7 +1312,7 @@ code { background: #f1f5f9; border-radius: 4px; padding: 1px 5px;
 
 <div class="report-footer">
   Kathmandu District TB Surveillance — Standardization &amp; Harmonization Project &nbsp;·&nbsp;
-  Nepal NTP / IIHMS · FHIR R4 · BS 2078–2082 &nbsp;·&nbsp;
+  Nepal NTP / IHIMS · FHIR R4 · BS 2078–2082 &nbsp;·&nbsp;
   Generated with Python + Plotly
 </div>
 

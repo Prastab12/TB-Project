@@ -77,7 +77,7 @@ def test_missingness():
             print("  Domain check         : All missing rows confirmed in Baishak/Jestha/Asar 2078")
             print("  FINAL CLASSIFICATION : MNAR — Structural Gap")
             print("  Reason: Source DHIS2 system had no sex/age data for these 3 months.")
-            print("  Action: Zero-fill. Flag in FHIR as data-absent-reason: not-reported.")
+            print("  Action: Zero-fill. Flag in FHIR as data-absent-reason: unknown.")
         else:
             print("  FINAL CLASSIFICATION : MAR — requires further investigation")
 

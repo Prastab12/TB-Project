@@ -30,7 +30,7 @@ MeasureScore = numerator ÷ denominator (dimensionless; multiply by 100,000 for 
 #### Age-Sex Band Counts (New Cases Only)
 
 Each of the 16 age-sex band variables represents the monthly count of **new** TB cases
-in that specific age group and sex. All 16 carry `data-absent-reason: not-reported`
+in that specific age group and sex. All 16 carry `data-absent-reason: unknown`
 for the three gap months (BS 2078 Baishak, Jestha, Asar).
 
 | Measure ID | Age Group | Sex | CSV Column |
@@ -74,7 +74,7 @@ No measureScore is set for cohort variables.
 ### Data Absent Reason
 
 BS 2078 Baishak, Jestha, and Asar have no sex or age data in the DHIS2 source.
-For these three months, **24 variables** carry `data-absent-reason: not-reported` —
+For these three months, **24 variables** carry `data-absent-reason: unknown` —
 a total of **72 affected MeasureReport instances**.
 
 Variables **not** affected (valid for all 60 months):
@@ -89,7 +89,7 @@ Variables **not** affected (valid for all 60 months):
     "_count": {
       "extension": [{
         "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-        "valueCode": "not-reported"
+        "valueCode": "unknown"
       }]
     }
   },
@@ -103,7 +103,7 @@ Variables **not** affected (valid for all 60 months):
   "_value": {
     "extension": [{
       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
-      "valueCode": "not-reported"
+      "valueCode": "unknown"
     }]
   }
 }

@@ -17,9 +17,9 @@ from datetime import datetime, timezone
 BASE         = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MEASURES_DIR = os.path.join(BASE, "fhir/measures/measures")
 BUNDLES_DIR  = os.path.join(BASE, "fhir/measure_reports/bundles")
-FHIR_BASE    = "https://iihms.gov.np/fhir"
+FHIR_BASE    = "https://ihims.gov.np/fhir"
 DATE         = "2026-05-22"
-PUBLISHER    = "Integrated Health Information Management System (IIHMS), Nepal"
+PUBLISHER    = "Integrated Health Information Management Section (IHIMS), Nepal"
 
 # (measure-id, title, num-csv-col, description, improvement, scoring)
 # scoring: "ratio" | "cohort"
@@ -159,7 +159,7 @@ def make_measure(measure_id, title, num_col, description, improvement, scoring):
         "experimental": False,
         "date": DATE,
         "publisher": PUBLISHER,
-        "contact": [{"telecom": [{"system": "url", "value": "https://iihms.gov.np"}]}],
+        "contact": [{"telecom": [{"system": "url", "value": "https://ihims.gov.np"}]}],
         "description": description,
         "scoring": {
             "coding": [{

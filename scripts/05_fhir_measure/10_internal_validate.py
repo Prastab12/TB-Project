@@ -15,7 +15,7 @@ CSV_PATH     = os.path.join(BASE, "data", "final", "final_cleaned_data.csv")
 REPORT_PATH  = os.path.join(BASE, "outputs", "reports",
                              "08_FHIR_Validation_Report.txt")
 
-FHIR_BASE = "https://iihms.gov.np/fhir"
+FHIR_BASE = "https://ihims.gov.np/fhir"
 NCP_URL   = f"{FHIR_BASE}/StructureDefinition/nepali-fiscal-period"
 DAR_URL   = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 POP_SYS   = "http://terminology.hl7.org/CodeSystem/measure-population"
@@ -478,7 +478,7 @@ def main():
     h(f"  Checks passed  : {rpt.passed}")
     h(f"  Errors         : {len(rpt.errors)}")
     h(f"  Warnings       : {len(rpt.warns)}")
-    h(f"  DAR entries    : {dar_total}  (data-absent-reason: not-reported)")
+    h(f"  DAR entries    : {dar_total}  (data-absent-reason: unknown)")
     h("")
     if rpt.errors:
         h("  ERRORS:")

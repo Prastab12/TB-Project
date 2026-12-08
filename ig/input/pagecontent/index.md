@@ -62,9 +62,9 @@ district estimates.
 
 BS 2078 Baishak, Jestha, and Asar are under-reported in the source data. MeasureReport
 instances for these months carry a
-`data-absent-reason` extension with code `not-reported` on the numerator population count.
+`data-absent-reason` extension with code `unknown` on the numerator population count.
 
 ### Contact
 
-**Publisher:** Integrated Health Information Management System (IIHMS), Nepal
-&nbsp; | &nbsp; <https://iihms.gov.np>
+**Publisher:** Integrated Health Information Management Section (IHIMS), Nepal
+&nbsp; | &nbsp; <https://ihims.gov.np>

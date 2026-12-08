@@ -15,8 +15,8 @@ from datetime import date
 
 BASE       = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT_DIR    = os.path.join(BASE, "fhir", "measures")
-FHIR_BASE  = "https://iihms.gov.np/fhir"
-PUBLISHER  = "Integrated Health Information Management System (IIHMS), Nepal"
+FHIR_BASE  = "https://ihims.gov.np/fhir"
+PUBLISHER  = "Integrated Health Information Management Section (IHIMS), Nepal"
 DATE       = date.today().isoformat()
 
 SCORING_SYS = "http://terminology.hl7.org/CodeSystem/measure-scoring"
@@ -37,35 +37,35 @@ MEASURES = [
      "New TB Cases (Female)",
      "new_cases_female",
      "Monthly count of newly registered TB cases among female patients in Kathmandu district. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("new-cases-male",
      "New TB Cases (Male)",
      "new_cases_male",
      "Monthly count of newly registered TB cases among male patients in Kathmandu district. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("relapse-total",
      "TB Relapse Cases (Total)",
      "relapse_total",
      "Monthly count of TB relapse (re-treatment) cases (male + female) in Kathmandu district. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("relapse-female",
      "TB Relapse Cases (Female)",
      "relapse_female",
      "Monthly count of TB relapse cases among female patients in Kathmandu district. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("relapse-male",
      "TB Relapse Cases (Male)",
      "relapse_male",
      "Monthly count of TB relapse cases among male patients in Kathmandu district. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("total-tb-notified",
@@ -78,14 +78,14 @@ MEASURES = [
      "Total TB Cases Notified (Female)",
      "total_tb_female",
      "Monthly total TB cases notified among female patients (new + relapse female). "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("total-tb-male",
      "Total TB Cases Notified (Male)",
      "total_tb_male",
      "Monthly total TB cases notified among male patients (new + relapse male). "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("hiv-positive",
@@ -97,82 +97,82 @@ MEASURES = [
     # ── Age-sex band counts — ratio (16 individual variables) ──────────────
     ("age-0to4-f",   "New TB Cases — Female, Age 0–4",   "0_to_4_f",
      "Monthly new TB cases among female patients aged 0–4 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-0to4-m",   "New TB Cases — Male, Age 0–4",     "0_to_4_m",
      "Monthly new TB cases among male patients aged 0–4 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-5to14-f",  "New TB Cases — Female, Age 5–14",  "5_to_14_f",
      "Monthly new TB cases among female patients aged 5–14 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-5to14-m",  "New TB Cases — Male, Age 5–14",    "5_to_14_m",
      "Monthly new TB cases among male patients aged 5–14 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-15to24-f", "New TB Cases — Female, Age 15–24", "15_to_24_f",
      "Monthly new TB cases among female patients aged 15–24 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-15to24-m", "New TB Cases — Male, Age 15–24",   "15_to_24_m",
      "Monthly new TB cases among male patients aged 15–24 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-25to34-f", "New TB Cases — Female, Age 25–34", "25_to_34_f",
      "Monthly new TB cases among female patients aged 25–34 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-25to34-m", "New TB Cases — Male, Age 25–34",   "25_to_34_m",
      "Monthly new TB cases among male patients aged 25–34 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-35to44-f", "New TB Cases — Female, Age 35–44", "35_to_44_f",
      "Monthly new TB cases among female patients aged 35–44 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-35to44-m", "New TB Cases — Male, Age 35–44",   "35_to_44_m",
      "Monthly new TB cases among male patients aged 35–44 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-45to54-f", "New TB Cases — Female, Age 45–54", "45_to_54_f",
      "Monthly new TB cases among female patients aged 45–54 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-45to54-m", "New TB Cases — Male, Age 45–54",   "45_to_54_m",
      "Monthly new TB cases among male patients aged 45–54 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-55to64-f", "New TB Cases — Female, Age 55–64", "55_to_64_f",
      "Monthly new TB cases among female patients aged 55–64 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-55to64-m", "New TB Cases — Male, Age 55–64",   "55_to_64_m",
      "Monthly new TB cases among male patients aged 55–64 years. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-65plus-f", "New TB Cases — Female, Age 65+",   "65_f",
      "Monthly new TB cases among female patients aged 65 years and above. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     ("age-65plus-m", "New TB Cases — Male, Age 65+",     "65_m",
      "Monthly new TB cases among male patients aged 65 years and above. "
-     "Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+     "Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
      None, "ratio"),
 
     # ── Treatment outcome counts — cohort (initial-population only) ────────
@@ -274,7 +274,7 @@ def build_measure(measure_id, title, csv_col, description, improvement, scoring)
         "date":         DATE,
         "publisher":    PUBLISHER,
         "contact":      [{"telecom": [{"system": "url",
-                                        "value": "https://iihms.gov.np"}]}],
+                                        "value": "https://ihims.gov.np"}]}],
         "description":  description,
         "scoring": {"coding": [{
             "system":  SCORING_SYS,

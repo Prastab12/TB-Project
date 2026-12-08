@@ -101,7 +101,7 @@ code { background: #f1f5f9; border-radius: 4px; padding: 1px 5px;
   <h1>Kathmandu District — TB Surveillance Standardization &amp; Harmonization</h1>
   <div class="subtitle">Phase-wise Project Report · BS 2078–2082 (April 2021 – July 2025)</div>
   <div class="meta">
-    Data Source: Nepal NTP / IIHMS DHIS2 &nbsp;·&nbsp; FHIR R4 Pipeline &nbsp;·&nbsp;
+    Data Source: Nepal NTP / IHIMS DHIS2 &nbsp;·&nbsp; FHIR R4 Pipeline &nbsp;·&nbsp;
     60 months · 32 variables · 1,920 MeasureReport resources &nbsp;·&nbsp;
     Generated: 2026-06-05
   </div>
@@ -127,7 +127,7 @@ code { background: #f1f5f9; border-radius: 4px; padding: 1px 5px;
   </div>
   
 <p>The project begins with ingestion of 60 months of TB surveillance data from the
-<strong>Integrated Information and Health Management System (IIHMS)</strong> DHIS2 platform
+<strong>Integrated Information and Health Management System (IHIMS)</strong> DHIS2 platform
 covering Kathmandu District, Bagmati Province, Nepal — BS 2078 Baishak to BS 2082 Asar
 (April 2021 – July 2025).</p>
 
@@ -335,7 +335,7 @@ NTP reporting cycle follow the BS calendar.</p>
 
 <div class='table-wrap'><table><caption>Table 4.2 — NepaliCalendarPeriod Extension Sub-extensions</caption><thead><tr><th>Sub-extension</th><th>Type</th><th>Cardinality</th><th>Example Value</th></tr></thead><tbody><tr><td>bs-year</td><td>integer</td><td>1..1 MS</td><td>2078</td></tr><tr><td>bs-month</td><td>string</td><td>1..1 MS</td><td>Shrawan</td></tr><tr><td>fiscal-year</td><td>string</td><td>1..1 MS</td><td>2078/79</td></tr></tbody></table></div>
 
-<div class="info-box"><span class="info-icon">🔗</span><span>Extension URL: <code>https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period</code> — registered under the IIHMS canonical namespace.</span></div>
+<div class="info-box"><span class="info-icon">🔗</span><span>Extension URL: <code>https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period</code> — registered under the IHIMS canonical namespace.</span></div>
 
 <h3>Data-Absent-Reason Encoding</h3>
 <p>Gap months are handled per HL7 FHIR R4 specification using the
@@ -365,7 +365,7 @@ FHIR Shorthand (FSH), compiled with SUSHI, and deployed to GitHub Pages via GitH
 
 <div class="stat-row"><div class="stat-card" style="border-left-color:#1c3761">
   <div class="stat-label">Package ID</div>
-  <div class="stat-value" style="color:#1c3761">iihms.nepal.tb</div>
+  <div class="stat-value" style="color:#1c3761">ihims.nepal.tb</div>
   <div class='stat-sub'>STU1</div>
 </div><div class="stat-card" style="border-left-color:#1c3761">
   <div class="stat-label">FHIR Version</div>
@@ -387,7 +387,7 @@ FHIR Shorthand (FSH), compiled with SUSHI, and deployed to GitHub Pages via GitH
 
 <h3>SUSHI Build Pipeline</h3>
 
-<div class='table-wrap'><table><caption>Table 5.2 — SUSHI Compilation Pipeline</caption><thead><tr><th>Stage</th><th>Tool</th><th>Version</th><th>Result</th></tr></thead><tbody><tr><td>FSH source authoring</td><td>FHIR Shorthand</td><td>—</td><td>6 .fsh files, 21 aliases</td></tr><tr><td>Compile FSH → FHIR JSON</td><td>SUSHI</td><td>v3.19.0</td><td>0 errors, 0 warnings</td></tr><tr><td>Generate example MRs</td><td>Python ETL</td><td>3.11</td><td>3 example MeasureReport JSONs</td></tr><tr><td>Build IG HTML</td><td>IG Publisher</td><td>latest</td><td>Full documentation site</td></tr><tr><td>Deploy</td><td>GitHub Pages</td><td>—</td><td>Live at iihms.gov.np/fhir/ (via GH Pages)</td></tr></tbody></table></div>
+<div class='table-wrap'><table><caption>Table 5.2 — SUSHI Compilation Pipeline</caption><thead><tr><th>Stage</th><th>Tool</th><th>Version</th><th>Result</th></tr></thead><tbody><tr><td>FSH source authoring</td><td>FHIR Shorthand</td><td>—</td><td>6 .fsh files, 21 aliases</td></tr><tr><td>Compile FSH → FHIR JSON</td><td>SUSHI</td><td>v3.19.0</td><td>0 errors, 0 warnings</td></tr><tr><td>Generate example MRs</td><td>Python ETL</td><td>3.11</td><td>3 example MeasureReport JSONs</td></tr><tr><td>Build IG HTML</td><td>IG Publisher</td><td>latest</td><td>Full documentation site</td></tr><tr><td>Deploy</td><td>GitHub Pages</td><td>—</td><td>Live at ihims.gov.np/fhir/ (via GH Pages)</td></tr></tbody></table></div>
 
 <div class="info-box"><span class="info-icon">🚀</span><span>The CI/CD pipeline triggers automatically on any push to <code>main</code> affecting the <code>ig/</code> path, ensuring the published IG always reflects the latest FSH source.</span></div>
 
@@ -562,7 +562,7 @@ district-level dataset.</p>
 
 <div class="report-footer">
   Kathmandu District TB Surveillance — Standardization &amp; Harmonization Project &nbsp;·&nbsp;
-  Nepal NTP / IIHMS · FHIR R4 · BS 2078–2082 &nbsp;·&nbsp;
+  Nepal NTP / IHIMS · FHIR R4 · BS 2078–2082 &nbsp;·&nbsp;
   Generated with Python + Plotly
 </div>
 

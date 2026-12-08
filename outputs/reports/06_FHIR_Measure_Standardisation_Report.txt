@@ -1,7 +1,7 @@
 ================================================================================
 PHASE 3: FHIR MEASURE STANDARDISATION REPORT
 ================================================================================
-Integrated Health Information Management System (IIHMS) | Nepal
+Integrated Health Information Management Section (IHIMS) | Nepal
 Date Generated : 2026-06-04
 District       : Kathmandu
 Reporting Period: BS 2078 Baishak – BS 2082 Chaitra (60 months)

@@ -1,5 +1,5 @@
-id: iihms.nepal.tb
-canonical: https://iihms.gov.np/fhir
+id: ihims.nepal.tb
+canonical: https://ihims.gov.np/fhir
 name: NepalTBImplementationGuide
 title: "Nepal NTP TB FHIR R4 Implementation Guide"
 description: >
@@ -16,9 +16,9 @@ license: CC0-1.0
 jurisdiction: urn:iso:std:iso:3166#NP "Nepal"
 
 publisher:
-  name: "Integrated Health Information Management System (IIHMS), Nepal"
-  url: https://iihms.gov.np
-  email: iihms@mohp.gov.np
+  name: "Integrated Health Information Management Section (IHIMS), Nepal"
+  url: https://ihims.gov.np
+  email: ihims@mohp.gov.np
 
 
 pages:

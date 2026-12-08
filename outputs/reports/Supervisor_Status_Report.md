@@ -3,7 +3,7 @@
 **To:** Supervisor / Project Lead
 **From:** Data Engineering Team
 **Date:** May 18, 2026
-**Project:** IIHMS TB Data Standardization (Exclusive Focus: Kathmandu District)
+**Project:** IHIMS TB Data Standardization (Exclusive Focus: Kathmandu District)
 **Status:** On Track
 
 ---
@@ -55,7 +55,7 @@ Below are the detailed, phase-wise results for the Kathmandu district pipeline.
 * **Month-Wise Bundling:** Restructured all outputs into hierarchical, isolated monthly folders.
 * **Clinical Nuance & Extensions:** 
   * Successfully mapped **Baishakh, Jestha, and Asar 2078 BS** as targeted unrecorded periods, setting the `data-absent-reason` primitive extension to `"not-reported"` for counts and uncomputable measure scores (like Notification Rate and Gender Ratio).
-  * Preserved strict local calendar context by appending a custom extension `https://iihms.gov.np/fhir/StructureDefinition/nepali-fiscal-period` containing structured sub-fields for `bs-year`, `bs-month`, and `fiscal-year` to guarantee complete traceability for local health analysts.
+  * Preserved strict local calendar context by appending a custom extension `https://ihims.gov.np/fhir/StructureDefinition/nepali-fiscal-period` containing structured sub-fields for `bs-year`, `bs-month`, and `fiscal-year` to guarantee complete traceability for local health analysts.
 * **Result:** Programmatically transformed 60 months of tabular Kathmandu data into exactly **660 valid individual JSON `MeasureReport` resources** and **60 custom collection Bundles**.
 
 ### Phase 5: Automated FHIR Validation

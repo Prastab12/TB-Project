@@ -404,7 +404,7 @@ def build():
             ["Average notification rate",f"{ann_notif:.1f} per 100,000 population"],
             ["FHIR MeasureReport resources","1,920 (32 variables × 60 months)"],
             ["FHIR validation pass rate","100% (77,368 checks)"],
-            ["IG version","v1.0.0 STU1 — iihms.nepal.tb"],
+            ["IG version","v1.0.0 STU1 — ihims.nepal.tb"],
             ["Data standard","HL7 FHIR R4 (4.0.1)"],
             ["Report date","2026-06-05"],
         ],
@@ -412,7 +412,7 @@ def build():
     )
     rb.divider()
     rb.para(
-        "Data Source: Nepal NTP / IIHMS DHIS2  ·  FHIR Canonical: https://iihms.gov.np/fhir",
+        "Data Source: Nepal NTP / IHIMS DHIS2  ·  FHIR Canonical: https://ihims.gov.np/fhir",
         italic=True, size=9, color="#9ca3af", align=WD_ALIGN_PARAGRAPH.CENTER,
     )
     rb.page_break()
@@ -442,7 +442,7 @@ def build():
         "This report presents the complete technical and analytical documentation of "
         "the Kathmandu District TB Surveillance Standardization & Harmonization Project — "
         "a seven-phase initiative that transforms 60 months of raw tuberculosis surveillance "
-        "data from the Nepal Integrated Information and Health Management System (IIHMS) "
+        "data from the Nepal Integrated Information and Health Management System (IHIMS) "
         "DHIS2 platform into fully HL7 FHIR R4-compliant, internationally interoperable "
         "health information resources."
     )
@@ -503,7 +503,7 @@ def build():
     rb.heading("1.1  Background & Context", level=2)
     rb.para(
         "Nepal's National Tuberculosis Programme (NTP) collects monthly TB surveillance "
-        "data at the district level through the IIHMS DHIS2 platform. Kathmandu District "
+        "data at the district level through the IHIMS DHIS2 platform. Kathmandu District "
         "is the programme's highest-burden urban district, accounting for approximately "
         "8–10% of Nepal's total annual TB notifications. For BS 2078–2082, this data was "
         "exported as a structured Excel file covering 60 consecutive calendar months."
@@ -567,7 +567,7 @@ def build():
                  width=Inches(6))
     rb.warning(
         "The 3-month gap coincides with BS 2078 Q1 (April–July 2021), the period of "
-        "the second COVID-19 wave in Nepal. IIHMS DHIS2 data entry for sex-disaggregated "
+        "the second COVID-19 wave in Nepal. IHIMS DHIS2 data entry for sex-disaggregated "
         "TB variables was disrupted during this period across multiple Bagmati Province "
         "districts. The gap is classified as MNAR (Missing Not At Random) — structural."
     )
@@ -948,7 +948,7 @@ def build():
         "the Bikram Sambat (BS) calendar. FHIR Period elements require Gregorian ISO 8601 "
         "dates — but the BS calendar context is essential for correct interpretation by "
         "Nepal NTP users and for fiscal year roll-up analysis. A custom FHIR extension "
-        "was designed and registered under the IIHMS canonical namespace to carry this "
+        "was designed and registered under the IHIMS canonical namespace to carry this "
         "context alongside the mandatory Gregorian dates."
     )
     rb.add_table(
@@ -972,7 +972,7 @@ def build():
         "For the 72 cells where sex/age data is absent (24 variables × 3 gap months), "
         "the HL7 FHIR data-absent-reason extension is applied per the FHIR R4 "
         "specification. The population count element is set to null, and the extension "
-        "is applied with valueCode: not-reported — indicating that data collection was "
+        "is applied with valueCode: unknown — indicating that data collection was "
         "not performed, as opposed to 'unknown' (data exists but is not available) or "
         "'error' (data collection failed). MeasureScore is also set to null for these "
         "MeasureReports."
@@ -1036,7 +1036,7 @@ def build():
         "for any system implementing the FHIR layer."
     )
     rb.para(
-        "This project's IG (package ID: iihms.nepal.tb, version 1.0.0) is the first "
+        "This project's IG (package ID: ihims.nepal.tb, version 1.0.0) is the first "
         "formal FHIR IG for Nepal NTP TB surveillance data. It is authored in FHIR "
         "Shorthand (FSH) — a domain-specific language that compiles to FHIR JSON — "
         "and compiled with SUSHI v3.19.0. The IG is published to GitHub Pages via "
@@ -1071,7 +1071,7 @@ def build():
     rb.para(
         "The TBMeasure profile constrains the base FHIR Measure resource to the "
         "Nepal NTP TB surveillance context. Key constraints include: url is required "
-        "(Must Support); identifier must use the IIHMS naming system; version follows "
+        "(Must Support); identifier must use the IHIMS naming system; version follows "
         "semantic versioning; scoring is bound to the MeasureScoring ValueSet (extensible); "
         "at least one group is required with at least one population; and each population "
         "must include a criteria element with a CQL expression reference."
@@ -1116,7 +1116,7 @@ def build():
         "output to GitHub Pages. Zero manual steps are required after an FSH commit."
     )
     rb.note(
-        "The CI/CD pipeline ensures the published IG at https://iihms.gov.np/fhir "
+        "The CI/CD pipeline ensures the published IG at https://ihims.gov.np/fhir "
         "always reflects the latest FSH source. Typical build time: 8–12 minutes."
     )
     rb.page_break()
@@ -1451,7 +1451,7 @@ def build():
         "100% FHIR R4 validation pass rate — 77,368 automated checks across 2,057 resources, 0 failures",
         "Custom NepaliCalendarPeriod FHIR extension — preserves BS calendar in all 1,920 MeasureReports",
         "Full data lineage — 102-entry audit log traces every transformation from raw Excel to final CSV",
-        "Zero-imputation integrity — gap months encoded via HL7 DAR (not-reported), never statistically filled",
+        "Zero-imputation integrity — gap months encoded via HL7 DAR (unknown), never statistically filled",
         "International interoperability — FHIR R4 resources directly exchangeable with WHO, OpenHIE, DHIS2",
         "Automated IG CI/CD — SUSHI + IG Publisher + GitHub Pages triggers on every push to main",
         "FHIR-native dashboard — Streamlit consumes live API data, not flat files",
@@ -1481,8 +1481,8 @@ def build():
 
     rb.section_break()
     rb.para(
-        "Data Source: Nepal NTP / IIHMS DHIS2  ·  Kathmandu District  ·  BS 2078–2082  ·  "
-        "FHIR Canonical: https://iihms.gov.np/fhir  ·  Report date: 2026-06-05",
+        "Data Source: Nepal NTP / IHIMS DHIS2  ·  Kathmandu District  ·  BS 2078–2082  ·  "
+        "FHIR Canonical: https://ihims.gov.np/fhir  ·  Report date: 2026-06-05",
         italic=True, size=9, color="#9ca3af",
         align=WD_ALIGN_PARAGRAPH.CENTER, space_before=12,
     )

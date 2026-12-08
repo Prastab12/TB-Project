@@ -194,7 +194,7 @@ st.title("Kathmandu District — TB Surveillance Dashboard")
 st.caption(
     f"BS {min(sel_years)}–{max(sel_years)} · "
     f"FHIR R4 · {len(fd)} months selected · "
-    "Source: Nepal NTP / IIHMS DHIS2"
+    "Source: Nepal NTP / IHIMS DHIS2"
 )
 st.divider()
 
@@ -293,7 +293,7 @@ else:
     if col_name in ["new_cases_female", "new_cases_male", "relapse_female",
                     "relapse_male"] + AGE_F_COLS + AGE_M_COLS:
         st.caption("Gap months (Baishak/Jestha/Asar 2078) excluded — "
-                   "data-absent-reason: not-reported in source.")
+                   "data-absent-reason: unknown in source.")
 
 st.divider()
 
@@ -479,5 +479,5 @@ st.divider()
 st.caption(
     "Data source: Nepal NTP DHIS2 → FHIR R4 MeasureReport pipeline · "
     "Kathmandu District · BS 2078–2082 · "
-    "FHIR canonical: https://iihms.gov.np/fhir"
+    "FHIR canonical: https://ihims.gov.np/fhir"
 )

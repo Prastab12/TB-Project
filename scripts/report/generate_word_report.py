@@ -779,7 +779,7 @@ def build():
     rb.heading("Phase 1 — Data Ingestion & Quality Assessment", level=1)
     rb.para(
         "The project begins with ingestion of 60 months of TB surveillance data from the "
-        "Integrated Health Information Management System (IHIMS) DHIS2 platform "
+        "Integrated Health Information Management Section (IHIMS) DHIS2 platform "
         "covering Kathmandu District, Bagmati Province, Nepal — BS 2078 Baishak through "
         "BS 2082 Asar (April 2021 – July 2025). This phase establishes the analytical "
         "baseline: dimensions, completeness, consistency, and epidemiological plausibility."
@@ -833,7 +833,7 @@ def build():
         "The heatmap below maps exactly which variable–month combinations carry a "
         "data-absent-reason flag. The 72 red cells (24 sex/age columns × 3 gap months) "
         "are later encoded using the HL7 FHIR data-absent-reason extension "
-        "(valueCode: not-reported) in Phase 4."
+        "(valueCode: unknown) in Phase 4."
     )
     rb.add_image(ch_dar_heatmap(),
                  "Figure 1.2 — DAR heatmap: 72 flagged cells (Baishak–Asar 2078)",
@@ -1157,7 +1157,7 @@ def build():
     rb.para(
         "Gap months (Baishak, Jestha, Asar 2078) are handled per HL7 FHIR R4 specification. "
         "For all 24 sex/age-dependent variables in those 3 months, population count is set "
-        "to null and the data-absent-reason extension is applied with valueCode: not-reported. "
+        "to null and the data-absent-reason extension is applied with valueCode: unknown. "
         "This preserves referential integrity while correctly signalling absent data."
     )
     rb.add_image(ch_dar_treemap(),
@@ -1598,7 +1598,7 @@ def build():
         "[AUDIT] Gap months identified by chron_order: {1, 2, 3} — Baishak, Jestha, Asar BS 2078.",
         "[AUDIT] Affected variables: 24 sex/age-disaggregated columns (16 age-band + 6 sex-split + 2 derived).",
         "[PASS] Found 72 DAR-encoded MeasureReport cells (24 variables x 3 gap months).",
-        "[PASS] Extension attribute 'not-reported' successfully bound to all 72 gap-month entries.",
+        "[PASS] Extension attribute 'unknown' successfully bound to all 72 gap-month entries.",
         "[PASS] Zero-fill integrity verified: DAR cells carry count = 0 with absence annotation.",
         "[PASS] Missingness mechanism classified as MNAR — HL7 DAR encoding applied; no imputation.",
         "",
@@ -1682,7 +1682,7 @@ def build():
         'jurisdiction: urn:iso:std:iso:3166#NP "Nepal"',
         "",
         "publisher:",
-        '  name:  "Integrated Health Information Management System (IHIMS), Nepal"',
+        '  name:  "Integrated Health Information Management Section (IHIMS), Nepal"',
         "  url:   https://ihims.gov.np",
         "  email: ihims@mohp.gov.np",
         "",
@@ -1930,7 +1930,7 @@ def build():
              "Traverses NepaliCalendarPeriod extension; extracts bs-year (int) and bs-month (string)"],
             ["DAR Handler",
              "group.population[0]._count extension",
-             "Detects data-absent-reason (not-reported) on gap months; stores None in DataFrame"],
+             "Detects data-absent-reason (unknown) on gap months; stores None in DataFrame"],
             ["Derived Indicators",
              "Pandas computation on parsed DataFrame",
              "Computes 7 indicators: TSR, mortality, LTFU, failure rate, notification rate, M:F ratio, HIV%"],

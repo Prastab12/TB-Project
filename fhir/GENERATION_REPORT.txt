@@ -42,15 +42,15 @@
     2.  died                          60     None
     3.  failed                        60     None
     4.  ltfu                          60     None
-    5.  new-cases-female              60     Baishak/Jestha/Asar 2078 (not-reported)
-    6.  new-cases-male                60     Baishak/Jestha/Asar 2078 (not-reported)
-    7.  new-cases-total               60     Baishak/Jestha/Asar 2078 (not-reported)
+    5.  new-cases-female              60     Baishak/Jestha/Asar 2078 (unknown)
+    6.  new-cases-male                60     Baishak/Jestha/Asar 2078 (unknown)
+    7.  new-cases-total               60     Baishak/Jestha/Asar 2078 (unknown)
     8.  not-eval                      60     None
     9.  pbc-reg                       60     None
-   10.  relapse-female                60     Baishak/Jestha/Asar 2078 (not-reported)
-   11.  relapse-male                  60     Baishak/Jestha/Asar 2078 (not-reported)
-   12.  relapse-total                 60     Baishak/Jestha/Asar 2078 (not-reported)
-   13.  total-tb-notified             60     Baishak/Jestha/Asar 2078 (not-reported)
+   10.  relapse-female                60     Baishak/Jestha/Asar 2078 (unknown)
+   11.  relapse-male                  60     Baishak/Jestha/Asar 2078 (unknown)
+   12.  relapse-total                 60     Baishak/Jestha/Asar 2078 (unknown)
+   13.  total-tb-notified             60     Baishak/Jestha/Asar 2078 (unknown)
 
    Note: relapse-total 2079-Magh has 1 additional DAR entry (empty in source CSV)
 
@@ -76,10 +76,10 @@
    bundle-relapse-total.json          Per-indicator          63
    bundle-total-tb-notified.json      Per-indicator          63
 
-4. DATA ABSENT REASON (not-reported)
+4. DATA ABSENT REASON (unknown)
 ----------------------------------------------------------------------
    Extension URL: http://hl7.org/fhir/StructureDefinition/data-absent-reason
-   Code         : not-reported
+   Code         : unknown
 
    Applied to   : 7 monthly notification variables
                   new_cases_total, new_cases_female, new_cases_male
@@ -96,7 +96,7 @@
    Organization  org-mohp       Ministry of Health and Population, Nepal
    Organization  org-ntp        National Tuberculosis Programme
    Location      loc-kathmandu  Kathmandu District, Nepal
-   Base URL      https://iihms.gov.np/fhir
+   Base URL      https://ihims.gov.np/fhir
 
 ======================================================================
   END OF REPORT

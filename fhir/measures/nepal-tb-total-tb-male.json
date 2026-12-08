@@ -1,11 +1,11 @@
 {
   "resourceType": "Measure",
   "id": "nepal-tb-total-tb-male",
-  "url": "https://iihms.gov.np/fhir/Measure/nepal-tb-total-tb-male",
+  "url": "https://ihims.gov.np/fhir/Measure/nepal-tb-total-tb-male",
   "identifier": [
     {
       "use": "official",
-      "system": "https://iihms.gov.np/fhir/NamingSystem/measure-identifiers",
+      "system": "https://ihims.gov.np/fhir/NamingSystem/measure-identifiers",
       "value": "nepal-tb-total-tb-male"
     }
   ],
@@ -15,18 +15,18 @@
   "status": "active",
   "experimental": false,
   "date": "2026-06-04",
-  "publisher": "Integrated Health Information Management System (IIHMS), Nepal",
+  "publisher": "Integrated Health Information Management Section (IHIMS), Nepal",
   "contact": [
     {
       "telecom": [
         {
           "system": "url",
-          "value": "https://iihms.gov.np"
+          "value": "https://ihims.gov.np"
         }
       ]
     }
   ],
-  "description": "Monthly total TB cases notified among male patients (new + relapse male). Data-absent-reason: not-reported for Baishak/Jestha/Asar 2078.",
+  "description": "Monthly total TB cases notified among male patients (new + relapse male). Data-absent-reason: unknown for Baishak/Jestha/Asar 2078.",
   "scoring": {
     "coding": [
       {
