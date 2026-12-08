@@ -4,14 +4,14 @@
 
 ---
 
-### Background
+## Background
 
 This Implementation Guide (IG) defines FHIR R4 profiles, extensions, and canonical
 instances for the **National Tuberculosis Programme (NTP)** of Nepal. It is developed
 as part of a Master's thesis on integrating DHIS2 aggregate data into a
 standards-compliant FHIR ecosystem using the Bikram Sambat (BS) calendar.
 
-### Scope
+## Scope
 
 The IG covers **Kathmandu district** aggregate monthly TB reporting for BS years
 **2078–2082**, including:
@@ -20,7 +20,7 @@ The IG covers **Kathmandu district** aggregate monthly TB reporting for BS years
 - Annual **Treatment Outcome** indicators — Cured, Failed, Died, LTFU, Not Evaluated
 - Custom extensions for the **Bikram Sambat (BS) calendar** and Nepali fiscal year
 
-### Architecture
+## Architecture
 
 ```
 DHIS2 CSV export
@@ -38,33 +38,33 @@ Python ETL (pandas + fhir.resources)
          Analytical Dashboard  (Chart.js)
 ```
 
-### Key Profiles
+## Key Profiles
 
 | Profile | Base Resource | Purpose |
 |---|---|---|
-| [TBMeasure](StructureDefinition-TBMeasure.html) | Measure | Defines a TB indicator with ratio or cohort scoring |
-| [TBMeasureReport](StructureDefinition-TBMeasureReport.html) | MeasureReport | Stores one month of aggregate data for a district |
+| [TBMeasure](StructureDefinition-tb-measure.html) | Measure | Defines a TB indicator with ratio or cohort scoring |
+| [TBMeasureReport](StructureDefinition-tb-measure-report.html) | MeasureReport | Stores one month of aggregate data for a district |
 
-### Key Extension
+## Key Extension
 
 | Extension | Purpose |
 |---|---|
-| [NepaliCalendarPeriod](StructureDefinition-NepaliCalendarPeriod.html) | Carries BS year, BS month, and Nepali fiscal year alongside the Gregorian `period` dates |
+| [NepaliCalendarPeriod](StructureDefinition-nepali-fiscal-period.html) | Carries BS year, BS month, and Nepali fiscal year alongside the Gregorian `period` dates |
 
-### Data Source
+## Data Source
 
 Data originates from the **DHIS2** system of the Ministry of Health and Population,
 Nepal, exported as monthly aggregate CSV and transformed via a Python ETL pipeline.
 Population denominators are drawn from CBS (Central Bureau of Statistics) mid-year
 district estimates.
 
-### Under-reported Months
+## Under-reported Months
 
 BS 2078 Baishak, Jestha, and Asar are under-reported in the source data. MeasureReport
 instances for these months carry a
 `data-absent-reason` extension with code `unknown` on the numerator population count.
 
-### Contact
+## Contact
 
 **Publisher:** Integrated Health Information Management Section (IHIMS), Nepal
 &nbsp; | &nbsp; <https://ihims.gov.np>

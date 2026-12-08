@@ -29,8 +29,8 @@ pages:
 
 menu:
   Home: index.html
-  Profiles: artifacts.html#structures-resource-profiles
-  Extensions: artifacts.html#structures-extension-definitions
+  Profiles: artifacts.html
+  Extensions: artifacts.html
   Artifacts: artifacts.html
 
 parameters:

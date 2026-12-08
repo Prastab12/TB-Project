@@ -6,13 +6,13 @@ BS 2078 Baishak through BS 2082 Chaitra (60 months, 1,920 MeasureReport instance
 
 ---
 
-### Monthly Notification Variables — Ratio Scoring
+## Monthly Notification Variables — Ratio Scoring
 
 Numerator = monthly TB case count from NTP reporting.  
 Denominator = CBS mid-year district population (annual figure, constant across all 12 months of a BS year).  
 MeasureScore = numerator ÷ denominator (dimensionless; multiply by 100,000 for rate per 100k population).
 
-#### Summary Counts
+### Summary Counts
 
 | Measure ID | Title | CSV Column | DAR for gap months? |
 |---|---|---|---|
@@ -27,7 +27,7 @@ MeasureScore = numerator ÷ denominator (dimensionless; multiply by 100,000 for 
 | `nepal-tb-total-tb-male` | Total TB Cases Notified (Male) | `total_tb_male` | Yes |
 | `nepal-tb-hiv-positive` | TB Patients with HIV Co-infection | `tb_hiv_positive` | No — valid all 60 months |
 
-#### Age-Sex Band Counts (New Cases Only)
+### Age-Sex Band Counts (New Cases Only)
 
 Each of the 16 age-sex band variables represents the monthly count of **new** TB cases
 in that specific age group and sex. All 16 carry `data-absent-reason: unknown`
@@ -54,7 +54,7 @@ for the three gap months (BS 2078 Baishak, Jestha, Asar).
 
 ---
 
-### Annual Treatment Cohort Variables — Cohort Scoring
+## Annual Treatment Cohort Variables — Cohort Scoring
 
 Population = `initial-population` count from the annual NTP treatment cohort.
 The same annual count is repeated for all 12 months of the BS fiscal year.
@@ -71,7 +71,7 @@ No measureScore is set for cohort variables.
 
 ---
 
-### Data Absent Reason
+## Data Absent Reason
 
 BS 2078 Baishak, Jestha, and Asar have no sex or age data in the DHIS2 source.
 For these three months, **24 variables** carry `data-absent-reason: unknown` —
